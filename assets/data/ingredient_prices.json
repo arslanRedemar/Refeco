@@ -1,0 +1,1550 @@
+[
+  {
+    "name": "미역",
+    "pricePerUnit": 2960.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "소고기 안심",
+    "pricePerUnit": 8000.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "돼지고기",
+    "pricePerUnit": 2000.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "베이컨",
+    "pricePerUnit": 2000.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "캔햄",
+    "pricePerUnit": 1600.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "비엔나소시지",
+    "pricePerUnit": 600.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "참치캔",
+    "pricePerUnit": 1800.0,
+    "unit": "캔",
+    "unitSize": 1.0
+  },
+  {
+    "name": "계란",
+    "pricePerUnit": 228.0,
+    "unit": "개",
+    "unitSize": 1.0
+  },
+  {
+    "name": "순두부",
+    "pricePerUnit": 400.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "두부",
+    "pricePerUnit": 1800.0,
+    "unit": "모",
+    "unitSize": 1.0
+  },
+  {
+    "name": "콩나물",
+    "pricePerUnit": 470.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "숙주나물",
+    "pricePerUnit": 400.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "팽이버섯",
+    "pricePerUnit": 1036.0,
+    "unit": "봉지",
+    "unitSize": 1.0
+  },
+  {
+    "name": "새송이버섯",
+    "pricePerUnit": 663.0,
+    "unit": "개",
+    "unitSize": 1.0
+  },
+  {
+    "name": "양파",
+    "pricePerUnit": 482.0,
+    "unit": "개",
+    "unitSize": 1.0
+  },
+  {
+    "name": "대파",
+    "pricePerUnit": 326.0,
+    "unit": "대",
+    "unitSize": 1.0
+  },
+  {
+    "name": "청양고추",
+    "pricePerUnit": 100.0,
+    "unit": "개",
+    "unitSize": 1.0
+  },
+  {
+    "name": "당근",
+    "pricePerUnit": 655.0,
+    "unit": "개",
+    "unitSize": 1.0
+  },
+  {
+    "name": "애호박",
+    "pricePerUnit": 1909.0,
+    "unit": "개",
+    "unitSize": 1.0
+  },
+  {
+    "name": "방울토마토",
+    "pricePerUnit": 205.0,
+    "unit": "개",
+    "unitSize": 1.0
+  },
+  {
+    "name": "마늘",
+    "pricePerUnit": 63.0,
+    "unit": "쪽",
+    "unitSize": 1.0
+  },
+  {
+    "name": "다진마늘",
+    "pricePerUnit": 200.0,
+    "unit": "큰술",
+    "unitSize": 1.0
+  },
+  {
+    "name": "청포묵",
+    "pricePerUnit": 200.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "볼어묵",
+    "pricePerUnit": 700.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "단무지",
+    "pricePerUnit": 200.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "크래미",
+    "pricePerUnit": 350.0,
+    "unit": "개",
+    "unitSize": 1.0
+  },
+  {
+    "name": "새우살",
+    "pricePerUnit": 1556.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "왕새우",
+    "pricePerUnit": 467.0,
+    "unit": "마리",
+    "unitSize": 1.0
+  },
+  {
+    "name": "명란",
+    "pricePerUnit": 3000.0,
+    "unit": "개",
+    "unitSize": 1.0
+  },
+  {
+    "name": "파스타면",
+    "pricePerUnit": 250.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "밥",
+    "pricePerUnit": 200.0,
+    "unit": "공기",
+    "unitSize": 1.0
+  },
+  {
+    "name": "김치",
+    "pricePerUnit": 250.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "간장",
+    "pricePerUnit": 100.0,
+    "unit": "큰술",
+    "unitSize": 1.0
+  },
+  {
+    "name": "진간장",
+    "pricePerUnit": 120.0,
+    "unit": "큰술",
+    "unitSize": 1.0
+  },
+  {
+    "name": "국간장",
+    "pricePerUnit": 100.0,
+    "unit": "큰술",
+    "unitSize": 1.0
+  },
+  {
+    "name": "고추장",
+    "pricePerUnit": 200.0,
+    "unit": "큰술",
+    "unitSize": 1.0
+  },
+  {
+    "name": "된장",
+    "pricePerUnit": 150.0,
+    "unit": "큰술",
+    "unitSize": 1.0
+  },
+  {
+    "name": "굴소스",
+    "pricePerUnit": 300.0,
+    "unit": "큰술",
+    "unitSize": 1.0
+  },
+  {
+    "name": "고춧가루",
+    "pricePerUnit": 265.0,
+    "unit": "큰술",
+    "unitSize": 1.0
+  },
+  {
+    "name": "참기름",
+    "pricePerUnit": 220.0,
+    "unit": "큰술",
+    "unitSize": 1.0
+  },
+  {
+    "name": "들기름",
+    "pricePerUnit": 240.0,
+    "unit": "큰술",
+    "unitSize": 1.0
+  },
+  {
+    "name": "식용유",
+    "pricePerUnit": 100.0,
+    "unit": "큰술",
+    "unitSize": 1.0
+  },
+  {
+    "name": "버터",
+    "pricePerUnit": 2700.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "설탕",
+    "pricePerUnit": 50.0,
+    "unit": "큰술",
+    "unitSize": 1.0
+  },
+  {
+    "name": "올리고당",
+    "pricePerUnit": 150.0,
+    "unit": "큰술",
+    "unitSize": 1.0
+  },
+  {
+    "name": "맛술",
+    "pricePerUnit": 100.0,
+    "unit": "큰술",
+    "unitSize": 1.0
+  },
+  {
+    "name": "소금",
+    "pricePerUnit": 30.0,
+    "unit": "큰술",
+    "unitSize": 1.0
+  },
+  {
+    "name": "후추",
+    "pricePerUnit": 50.0,
+    "unit": "약간",
+    "unitSize": 1.0
+  },
+  {
+    "name": "통깨",
+    "pricePerUnit": 200.0,
+    "unit": "큰술",
+    "unitSize": 1.0
+  },
+  {
+    "name": "깨소금",
+    "pricePerUnit": 150.0,
+    "unit": "큰술",
+    "unitSize": 1.0
+  },
+  {
+    "name": "김가루",
+    "pricePerUnit": 150.0,
+    "unit": "줌",
+    "unitSize": 1.0
+  },
+  {
+    "name": "코인 육수",
+    "pricePerUnit": 200.0,
+    "unit": "개",
+    "unitSize": 1.0
+  },
+  {
+    "name": "가루육수",
+    "pricePerUnit": 500.0,
+    "unit": "포",
+    "unitSize": 1.0
+  },
+  {
+    "name": "참치액",
+    "pricePerUnit": 150.0,
+    "unit": "큰술",
+    "unitSize": 1.0
+  },
+  {
+    "name": "까나리액젓",
+    "pricePerUnit": 200.0,
+    "unit": "큰술",
+    "unitSize": 1.0
+  },
+  {
+    "name": "매실액기스",
+    "pricePerUnit": 150.0,
+    "unit": "큰술",
+    "unitSize": 1.0
+  },
+  {
+    "name": "레몬즙",
+    "pricePerUnit": 200.0,
+    "unit": "큰술",
+    "unitSize": 1.0
+  },
+  {
+    "name": "건파슬리",
+    "pricePerUnit": 100.0,
+    "unit": "큰술",
+    "unitSize": 1.0
+  },
+  {
+    "name": "식초",
+    "pricePerUnit": 100.0,
+    "unit": "큰술",
+    "unitSize": 1.0
+  },
+  {
+    "name": "어린잎채소",
+    "pricePerUnit": 1200.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "삼겹살",
+    "pricePerUnit": 2637.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "대패삼겹살",
+    "pricePerUnit": 2700.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "차돌박이",
+    "pricePerUnit": 5000.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "우삼겹",
+    "pricePerUnit": 4000.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "항정살",
+    "pricePerUnit": 2500.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "앞다리살",
+    "pricePerUnit": 1500.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "닭가슴살",
+    "pricePerUnit": 500.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "닭고기",
+    "pricePerUnit": 626.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "닭다리살",
+    "pricePerUnit": 700.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "닭봉",
+    "pricePerUnit": 600.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "닭안심",
+    "pricePerUnit": 550.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "다진소고기",
+    "pricePerUnit": 4000.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "돈가스",
+    "pricePerUnit": 1500.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "가지",
+    "pricePerUnit": 800.0,
+    "unit": "개",
+    "unitSize": 1.0
+  },
+  {
+    "name": "감자",
+    "pricePerUnit": 1122.0,
+    "unit": "개",
+    "unitSize": 1.0
+  },
+  {
+    "name": "고구마",
+    "pricePerUnit": 1031.0,
+    "unit": "개",
+    "unitSize": 1.0
+  },
+  {
+    "name": "깻잎",
+    "pricePerUnit": 2916.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "무",
+    "pricePerUnit": 183.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "배추",
+    "pricePerUnit": 248.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "버섯",
+    "pricePerUnit": 1200.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "브로콜리",
+    "pricePerUnit": 631.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "부추",
+    "pricePerUnit": 1607.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "상추",
+    "pricePerUnit": 1067.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "시금치",
+    "pricePerUnit": 976.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "양배추",
+    "pricePerUnit": 198.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "양상추",
+    "pricePerUnit": 929.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "알배추",
+    "pricePerUnit": 402.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "오이",
+    "pricePerUnit": 1632.0,
+    "unit": "개",
+    "unitSize": 1.0
+  },
+  {
+    "name": "쪽파",
+    "pricePerUnit": 400.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "꽈리고추",
+    "pricePerUnit": 50.0,
+    "unit": "개",
+    "unitSize": 1.0
+  },
+  {
+    "name": "청경채",
+    "pricePerUnit": 600.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "봄동",
+    "pricePerUnit": 400.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "냉이",
+    "pricePerUnit": 2000.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "영양부추",
+    "pricePerUnit": 1607.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "취나물",
+    "pricePerUnit": 1500.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "느타리버섯",
+    "pricePerUnit": 995.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "파프리카",
+    "pricePerUnit": 2200.0,
+    "unit": "개",
+    "unitSize": 1.0
+  },
+  {
+    "name": "홍고추",
+    "pricePerUnit": 100.0,
+    "unit": "개",
+    "unitSize": 1.0
+  },
+  {
+    "name": "풋고추",
+    "pricePerUnit": 80.0,
+    "unit": "개",
+    "unitSize": 1.0
+  },
+  {
+    "name": "매운고추",
+    "pricePerUnit": 300.0,
+    "unit": "개",
+    "unitSize": 1.0
+  },
+  {
+    "name": "마늘종",
+    "pricePerUnit": 1607.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "얼갈이배추",
+    "pricePerUnit": 308.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "새싹채소",
+    "pricePerUnit": 1200.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "샐러드채소",
+    "pricePerUnit": 1000.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "토마토",
+    "pricePerUnit": 758.0,
+    "unit": "개",
+    "unitSize": 1.0
+  },
+  {
+    "name": "다시마",
+    "pricePerUnit": 3165.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "굴",
+    "pricePerUnit": 2089.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "오징어",
+    "pricePerUnit": 2621.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "오징어채",
+    "pricePerUnit": 2621.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "건새우",
+    "pricePerUnit": 5000.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "멸치",
+    "pricePerUnit": 2549.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "진미채",
+    "pricePerUnit": 2000.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "우유",
+    "pricePerUnit": 250.0,
+    "unit": "ml",
+    "unitSize": 100.0
+  },
+  {
+    "name": "메추리알",
+    "pricePerUnit": 80.0,
+    "unit": "개",
+    "unitSize": 1.0
+  },
+  {
+    "name": "치즈",
+    "pricePerUnit": 1500.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "치즈분말",
+    "pricePerUnit": 2000.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "납작어묵",
+    "pricePerUnit": 700.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "사각어묵",
+    "pricePerUnit": 700.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "만두",
+    "pricePerUnit": 300.0,
+    "unit": "개",
+    "unitSize": 1.0
+  },
+  {
+    "name": "떡볶이떡",
+    "pricePerUnit": 400.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "떡국떡",
+    "pricePerUnit": 300.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "가래떡",
+    "pricePerUnit": 250.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "라이스페이퍼",
+    "pricePerUnit": 50.0,
+    "unit": "장",
+    "unitSize": 1.0
+  },
+  {
+    "name": "즉석밥",
+    "pricePerUnit": 1500.0,
+    "unit": "개",
+    "unitSize": 1.0
+  },
+  {
+    "name": "식빵",
+    "pricePerUnit": 350.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "모닝빵",
+    "pricePerUnit": 300.0,
+    "unit": "개",
+    "unitSize": 1.0
+  },
+  {
+    "name": "도토리묵",
+    "pricePerUnit": 300.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "스위트콘",
+    "pricePerUnit": 300.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "감자전분",
+    "pricePerUnit": 150.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "베이킹파우더",
+    "pricePerUnit": 200.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "박력분",
+    "pricePerUnit": 150.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "밀가루",
+    "pricePerUnit": 150.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "부침가루",
+    "pricePerUnit": 200.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "당면",
+    "pricePerUnit": 500.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "소면",
+    "pricePerUnit": 400.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "레몬",
+    "pricePerUnit": 800.0,
+    "unit": "개",
+    "unitSize": 1.0
+  },
+  {
+    "name": "아보카도",
+    "pricePerUnit": 2500.0,
+    "unit": "개",
+    "unitSize": 1.0
+  },
+  {
+    "name": "옥수수",
+    "pricePerUnit": 1200.0,
+    "unit": "개",
+    "unitSize": 1.0
+  },
+  {
+    "name": "아몬드",
+    "pricePerUnit": 2000.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "꿀",
+    "pricePerUnit": 300.0,
+    "unit": "큰술",
+    "unitSize": 1.0
+  },
+  {
+    "name": "물엿",
+    "pricePerUnit": 300.0,
+    "unit": "ml",
+    "unitSize": 100.0
+  },
+  {
+    "name": "알룰로스",
+    "pricePerUnit": 200.0,
+    "unit": "큰술",
+    "unitSize": 1.0
+  },
+  {
+    "name": "원당",
+    "pricePerUnit": 100.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "슈가파우더",
+    "pricePerUnit": 200.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "생강",
+    "pricePerUnit": 1526.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "복합조미료",
+    "pricePerUnit": 100.0,
+    "unit": "작은술",
+    "unitSize": 1.0
+  },
+  {
+    "name": "청주",
+    "pricePerUnit": 120.0,
+    "unit": "큰술",
+    "unitSize": 1.0
+  },
+  {
+    "name": "쯔유",
+    "pricePerUnit": 200.0,
+    "unit": "큰술",
+    "unitSize": 1.0
+  },
+  {
+    "name": "카레가루",
+    "pricePerUnit": 200.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "들깨가루",
+    "pricePerUnit": 200.0,
+    "unit": "큰술",
+    "unitSize": 1.0
+  },
+  {
+    "name": "연겨자",
+    "pricePerUnit": 150.0,
+    "unit": "큰술",
+    "unitSize": 1.0
+  },
+  {
+    "name": "와사비",
+    "pricePerUnit": 800.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "검은깨",
+    "pricePerUnit": 2000.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "홀그레인머스터드",
+    "pricePerUnit": 400.0,
+    "unit": "큰술",
+    "unitSize": 1.0
+  },
+  {
+    "name": "케첩",
+    "pricePerUnit": 400.0,
+    "unit": "ml",
+    "unitSize": 100.0
+  },
+  {
+    "name": "토마토소스",
+    "pricePerUnit": 300.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "스리라차소스",
+    "pricePerUnit": 700.0,
+    "unit": "ml",
+    "unitSize": 100.0
+  },
+  {
+    "name": "연와사비",
+    "pricePerUnit": 200.0,
+    "unit": "큰술",
+    "unitSize": 1.0
+  },
+  {
+    "name": "바질",
+    "pricePerUnit": 800.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "파슬리가루",
+    "pricePerUnit": 600.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "페페론치노",
+    "pricePerUnit": 800.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "들깨",
+    "pricePerUnit": 1500.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "딸기잼",
+    "pricePerUnit": 150.0,
+    "unit": "큰술",
+    "unitSize": 1.0
+  },
+  {
+    "name": "초콜릿",
+    "pricePerUnit": 2000.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "고추기름",
+    "pricePerUnit": 500.0,
+    "unit": "ml",
+    "unitSize": 100.0
+  },
+  {
+    "name": "멸치다시마물",
+    "pricePerUnit": 50.0,
+    "unit": "ml",
+    "unitSize": 100.0
+  },
+  {
+    "name": "냉장고속채소",
+    "pricePerUnit": 300.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "물",
+    "pricePerUnit": 0.0,
+    "unit": "ml",
+    "unitSize": 100.0
+  },
+  {
+    "name": "슬라이스치즈",
+    "pricePerUnit": 1500.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "슬라이스햄",
+    "pricePerUnit": 1200.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "머스타드",
+    "pricePerUnit": 600.0,
+    "unit": "ml",
+    "unitSize": 100.0
+  },
+  {
+    "name": "매실청",
+    "pricePerUnit": 200.0,
+    "unit": "ml",
+    "unitSize": 100.0
+  },
+  {
+    "name": "육수 or물",
+    "pricePerUnit": 100.0,
+    "unit": "ml",
+    "unitSize": 100.0
+  },
+  {
+    "name": "떡",
+    "pricePerUnit": 350.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "또띠아",
+    "pricePerUnit": 300.0,
+    "unit": "장",
+    "unitSize": 1.0
+  },
+  {
+    "name": "소고기등심",
+    "pricePerUnit": 9000.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "피자치즈",
+    "pricePerUnit": 1500.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "표고버섯",
+    "pricePerUnit": 2000.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "멸치육수",
+    "pricePerUnit": 100.0,
+    "unit": "ml",
+    "unitSize": 100.0
+  },
+  {
+    "name": "미니파프리카",
+    "pricePerUnit": 1200.0,
+    "unit": "개",
+    "unitSize": 1.0
+  },
+  {
+    "name": "치킨너겟",
+    "pricePerUnit": 700.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "파슬리",
+    "pricePerUnit": 1000.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "치킨스톡",
+    "pricePerUnit": 200.0,
+    "unit": "개",
+    "unitSize": 1.0
+  },
+  {
+    "name": "각종채소",
+    "pricePerUnit": 300.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "견과류",
+    "pricePerUnit": 2500.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "핫초코가루",
+    "pricePerUnit": 1000.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "멸치액젓",
+    "pricePerUnit": 150.0,
+    "unit": "큰술",
+    "unitSize": 1.0
+  },
+  {
+    "name": "피망",
+    "pricePerUnit": 800.0,
+    "unit": "개",
+    "unitSize": 1.0
+  },
+  {
+    "name": "오이고추",
+    "pricePerUnit": 300.0,
+    "unit": "개",
+    "unitSize": 1.0
+  },
+  {
+    "name": "소시지",
+    "pricePerUnit": 1200.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "닭가슴살 통조림",
+    "pricePerUnit": 2500.0,
+    "unit": "캔",
+    "unitSize": 1.0
+  },
+  {
+    "name": "칠리소스",
+    "pricePerUnit": 500.0,
+    "unit": "ml",
+    "unitSize": 100.0
+  },
+  {
+    "name": "연두부",
+    "pricePerUnit": 400.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "고등어",
+    "pricePerUnit": 1500.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "각종자투리 야채",
+    "pricePerUnit": 300.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "호두",
+    "pricePerUnit": 2500.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "돌나물",
+    "pricePerUnit": 1500.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "사과",
+    "pricePerUnit": 2500.0,
+    "unit": "개",
+    "unitSize": 1.0
+  },
+  {
+    "name": "코코아파우더",
+    "pricePerUnit": 1000.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "계란노른자",
+    "pricePerUnit": 150.0,
+    "unit": "개",
+    "unitSize": 1.0
+  },
+  {
+    "name": "바닐라에센스",
+    "pricePerUnit": 200.0,
+    "unit": "작은술",
+    "unitSize": 1.0
+  },
+  {
+    "name": "숙주",
+    "pricePerUnit": 400.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "곤약",
+    "pricePerUnit": 300.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "허브솔트",
+    "pricePerUnit": 500.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "훈제오리",
+    "pricePerUnit": 2200.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "고추참치",
+    "pricePerUnit": 2000.0,
+    "unit": "캔",
+    "unitSize": 1.0
+  },
+  {
+    "name": "삼치",
+    "pricePerUnit": 2000.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "푸실리면",
+    "pricePerUnit": 250.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "맛살",
+    "pricePerUnit": 700.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "모짜렐라치즈",
+    "pricePerUnit": 1500.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "멸치다시마티백",
+    "pricePerUnit": 500.0,
+    "unit": "개",
+    "unitSize": 1.0
+  },
+  {
+    "name": "참나물",
+    "pricePerUnit": 1500.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "가시오이",
+    "pricePerUnit": 1632.0,
+    "unit": "개",
+    "unitSize": 1.0
+  },
+  {
+    "name": "우동면",
+    "pricePerUnit": 300.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "소고기 국거리용",
+    "pricePerUnit": 4500.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "쌀뜨물",
+    "pricePerUnit": 0.0,
+    "unit": "ml",
+    "unitSize": 100.0
+  },
+  {
+    "name": "참치액젓",
+    "pricePerUnit": 150.0,
+    "unit": "큰술",
+    "unitSize": 1.0
+  },
+  {
+    "name": "돼지고기 다짐육",
+    "pricePerUnit": 1800.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "소고기 다짐육",
+    "pricePerUnit": 4000.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "빵가루",
+    "pricePerUnit": 200.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "양송이버섯",
+    "pricePerUnit": 1200.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "파마산치즈",
+    "pricePerUnit": 2500.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "체다치즈",
+    "pricePerUnit": 2000.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "김",
+    "pricePerUnit": 800.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "생수",
+    "pricePerUnit": 600.0,
+    "unit": "개",
+    "unitSize": 1.0
+  },
+  {
+    "name": "사과식초",
+    "pricePerUnit": 200.0,
+    "unit": "ml",
+    "unitSize": 100.0
+  },
+  {
+    "name": "밥새우",
+    "pricePerUnit": 3000.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "생강청",
+    "pricePerUnit": 150.0,
+    "unit": "큰술",
+    "unitSize": 1.0
+  },
+  {
+    "name": "건미역",
+    "pricePerUnit": 2960.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "날치알",
+    "pricePerUnit": 3000.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "그릭요거트",
+    "pricePerUnit": 800.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "블루베리",
+    "pricePerUnit": 700.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "호밀빵",
+    "pricePerUnit": 400.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "사골국물",
+    "pricePerUnit": 500.0,
+    "unit": "ml",
+    "unitSize": 100.0
+  },
+  {
+    "name": "갈은사과",
+    "pricePerUnit": 300.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "갈비",
+    "pricePerUnit": 6000.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "밤",
+    "pricePerUnit": 200.0,
+    "unit": "개",
+    "unitSize": 1.0
+  },
+  {
+    "name": "대추",
+    "pricePerUnit": 100.0,
+    "unit": "개",
+    "unitSize": 1.0
+  },
+  {
+    "name": "배",
+    "pricePerUnit": 2500.0,
+    "unit": "개",
+    "unitSize": 1.0
+  },
+  {
+    "name": "월계수잎",
+    "pricePerUnit": 20.0,
+    "unit": "개",
+    "unitSize": 1.0
+  },
+  {
+    "name": "낙지",
+    "pricePerUnit": 3000.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "크림소스",
+    "pricePerUnit": 500.0,
+    "unit": "ml",
+    "unitSize": 100.0
+  },
+  {
+    "name": "콩비지",
+    "pricePerUnit": 300.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "만두 삶은 육수",
+    "pricePerUnit": 50.0,
+    "unit": "ml",
+    "unitSize": 100.0
+  },
+  {
+    "name": "연근",
+    "pricePerUnit": 500.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "쌀",
+    "pricePerUnit": 340.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "다시마 우린물",
+    "pricePerUnit": 50.0,
+    "unit": "ml",
+    "unitSize": 100.0
+  },
+  {
+    "name": "비빔면",
+    "pricePerUnit": 300.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "쭈꾸미",
+    "pricePerUnit": 3000.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "미원",
+    "pricePerUnit": 30.0,
+    "unit": "작은술",
+    "unitSize": 1.0
+  },
+  {
+    "name": "올리브유",
+    "pricePerUnit": 1000.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "마요네즈",
+    "pricePerUnit": 1300.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "쌈장",
+    "pricePerUnit": 700.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "황태채",
+    "pricePerUnit": 6000.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "핫소스",
+    "pricePerUnit": 7000.0,
+    "unit": "ml",
+    "unitSize": 100.0
+  },
+  {
+    "name": "초고추장",
+    "pricePerUnit": 500.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "맛소금",
+    "pricePerUnit": 530.0,
+    "unit": "g",
+    "unitSize": 100.0
+  },
+  {
+    "name": "생강가루",
+    "pricePerUnit": 2800.0,
+    "unit": "g",
+    "unitSize": 100.0
+  }
+]

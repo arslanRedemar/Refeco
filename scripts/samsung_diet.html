@@ -1,0 +1,2481 @@
+
+
+
+
+
+
+
+ 
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html class="hScroll" xmlns="http://www.w3.org/1999/xhtml" xml:lang="ko" lang="ko">
+<head>
+	<!-- 2023.07.24: GA Login User ID Start -->
+	<!-- Login User ID -->
+	<script>
+		var pidEnc = null;
+		var useragentTmp = '';
+		
+			
+			
+				pidEnc = '000000';
+			
+		
+		//console.log('pidEnc ::: ['+pidEnc+']');
+		
+			
+				useragentTmp = 'PC';
+			
+			
+			
+		
+		
+		var dataLayer = [];
+		dataLayer.push({
+			'user': {
+			'user_id': pidEnc,	// 로그인 한 경우 암호화 된 회원번호 / * 비회원일 경우 “Null”로 표기
+			'useragent': useragentTmp
+			}
+		});
+	</script>
+	<!-- 2023.07.24: GA Login User ID End -->
+
+	<!-- Google Tag Manager 20191120 -->
+	<script>
+	(function(w,d,s,l,i){w[l]=w[l]||[];
+	w[l].push({'gtm.start': new Date().getTime(),event:'gtm.js'});
+	var f=d.getElementsByTagName(s)[0], j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;
+	j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+	})(window,document,'script','dataLayer','GTM-TZ952TK');
+	</script>
+	<!-- End Google Tag Manager -->
+	<!-- Google Tag Manager GA4 셋팅용 신규 코드 20230420-->
+	<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+	new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+	j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+	'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+	})(window,document,'script','dataLayer','GTM-PXBGG5H');</script>
+	<!-- End Google Tag Manager -->
+
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta http-equiv="Content-Style-Type" content="text/css" />
+<meta http-equiv="Content-Script-Type" content="text/javascript" />
+
+
+	
+	
+		
+			
+			
+				<title>영양팀 | 삼성서울병원</title>
+			
+			
+	
+
+<meta name="robots" content="index,follow" />
+
+	
+	
+		<!-- <meta name="description" content="삼성서울병원 홈페이지" /> -->
+		
+		<meta name="description" content="삼성서울병원 홈페이지 - 영양팀 - 질환별 영양관리" />
+	
+
+<meta name="copyright" content="Copyright(C) 1996-2015 By SAMSUNG Medical Center. All Rights Reserved" />
+<meta name="author" content="삼성서울병원" />
+<meta name="keywords" content="삼성서울병원 영양팀 ,삼성서울병원" />
+<meta property="og:image" content="http://www.samsunghospital.com/upload/editor/images/logomedschedule03.jpg" />
+
+<link rel="apple-touch-icon" href="/_newhome/ui/_component/static/img/ico/favicon.ico" />
+<link rel="shortcut icon" href="/_newhome/ui/_component/static/img/ico/favicon.ico" />
+
+<link rel="stylesheet" type="text/css" href="/dept/css/dept_base.css" media="screen, print" />
+<link rel="stylesheet" type="text/css" href="/dept/css/dept_layout.css" media="screen, print" />
+<link rel="stylesheet" type="text/css" href="/dept/css/idangerous.swiper.css" media="screen, print" />
+
+
+
+	
+	<link rel="stylesheet" type="text/css" href="/dept/css/dept_incSMC.css" media="screen, print" />
+	
+		<link rel="stylesheet" type="text/css" href="/css/medical.css" media="screen, print" />
+	
+<link rel="stylesheet" type="text/css" href="/dept/css/dept_print.css" media="print" />
+
+
+<script type="text/javascript" src="/dept/js/front-end.dept.js"></script>
+<script type="text/javascript" src="/dept/js/jquery.pack.js"></script>
+<script type="text/javascript" src="/js/pcn_common.js"></script>
+<script type="text/JavaScript" src="/js/pcn_validate.js"></script>
+<script type="text/JavaScript" src="/dept/js/idangerous.swiper.js"></script>
+<script src="/dept/js/jquery-1.11.1.min.js"></script>
+<script src="/dept/js/jquery-ui-1.11.2/jquery-ui.min.js"></script>
+<script type="text/javascript">
+//<![CDATA[
+$(document).ready(function(){
+	function check3depth_noneblock(){ //교육인재개발실처럼 3뎁스 메뉴인데 lnb로 노출안하고 탭으로 노출할때. 참고로 원래템플릿은 4뎁스만 탭이 생성된다.
+		if($('.editorContents').find('.tabDepth_like4').length > 0){ //탭을 에디터에 하드코딩함. tabDepth_like4
+			$('#leftMenu > ul > li.on > ul.deptsection_3depth_menu').hide(); //이럴땐 lnb에 3뎁스 노출 삭제
+		}
+	}
+	check3depth_noneblock();
+	
+	(function () {
+		var $item = $('.accordianList dl');
+		var $title = $('.accordianList dt');
+		var $panel = $('.accordianList dd');
+
+		$title.on('click', function() {
+
+			var $thisItem = $(this).parent('dl');
+			var $thisTitle = $(this);
+			
+			if( $item.not($thisItem).hasClass('active') ) {
+				$item.not($thisItem).removeClass('active');
+			}
+
+			if( $thisItem.hasClass('active') ) {
+				$thisItem.removeClass('active')
+			} else {
+				$thisItem.addClass('active')
+			}
+		});
+	})();
+	
+});
+//]]>
+</script>
+
+<!--[if lte IE 6]><script type="text/javascript" src="/dept/js/ie6.dept.js"></script><![endif]-->
+
+<!-- IE8_개발자도구_사용차단 _ActiveX_모듈 -->
+<!--[if IE 8]>
+<object id="IE8TOOLS" classid="CLSID:5441F297-BB6C-4D6C-9E05-4FD14D96B605" codebase='/IE8ActiveX/IE8Tools.cab#version=2009,4,6,7' width="0" height="0" ></object>
+<script type="text/javascript">
+//<![CDATA[
+	IE8TOOLS.SetDisabled();
+//]]>
+</script><noscript></noscript>
+<![endif]-->
+
+
+<style type="text/css">
+.transplantOrg{display:none; position:absolute;left:0;top:0;left:50%;top:50%;margin:-20px 0 0 -175px;}
+.transplantOrg .organ-inner a{display: block; position: absolute; top: 12px; right: 25px; width: 15px; height: 15px; text-indent: -9999px; background: url('http://www.samsunghospital.com/dept/images/carecancer_popup_close.png') no-repeat;}
+.organ-inner{position:absolute;left:0;top:0; width:100%;height:100%;text-align:center;}
+.organ-inner:before{content:'';display:inline-block;overflow:hidden;width:1px;height:100%;margin-left:-5px;vertical-align:middle;}
+.organ-inner div{  position: relative;  width: 340px;  margin: 0 auto;}
+#content .newDept.eduWrapIntern .table-default th, #content .newDept.eduWrapIntern .table-default td {font-size:13px !important;}
+#content .newDept.eduWrapIntern .table-default-boldth th {font-weight:bold;}
+</style>
+
+<script type="text/javascript">
+$(function(){
+	$('.organ').on('click', function(e){
+		e.preventDefault();
+		var $id = $(this).attr('href');
+		$('.transplantOrg').hide();
+		$($id).show();
+	})
+	$('.organ-inner a').on('click', function(ev){
+		ev.preventDefault();
+		$('.transplantOrg').hide();
+	})
+	
+	noticeScheduleMore();
+
+});
+</script>
+<script>
+	(function () {
+		var $item = $('.accordianList dl');
+		var $title = $('.accordianList dt');
+		var $panel = $('.accordianList dd');
+
+		$title.on('click', function() {
+
+			var $thisItem = $(this).parent('dl');
+			var $thisTitle = $(this);
+			
+			if( $item.not($thisItem).hasClass('active') ) {
+				$item.not($thisItem).removeClass('active');
+			}
+
+			if( $thisItem.hasClass('active') ) {
+				$thisItem.removeClass('active')
+			} else {
+				$thisItem.addClass('active')
+			}
+		});
+	})();
+	</script>
+</head>
+
+
+
+
+
+
+
+	<body id="subPage">
+
+
+
+	<!-- 2023.07.24: GA Login User ID Start -->
+	<!-- Login User ID -->
+	<script>
+		var pidEnc = null;
+		var useragentTmp = '';
+		
+			
+			
+				pidEnc = '000000';
+			
+		
+		//console.log('pidEnc ::: ['+pidEnc+']');
+		
+			
+				useragentTmp = 'PC';
+			
+			
+			
+		
+		
+		var dataLayer = [];
+		dataLayer.push({
+			'user': {
+			'user_id': pidEnc,	// 로그인 한 경우 암호화 된 회원번호 / * 비회원일 경우 “Null”로 표기
+			'useragent': useragentTmp
+			}
+		});
+	</script>
+	<!-- 2023.07.24: GA Login User ID End -->
+
+	<!-- Google Tag Manager (noscript) 20191120 -->
+	<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TZ952TK" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+	<!-- End Google Tag Manager (noscript) -->
+	<!-- Google Tag Manager GA4 셋팅용 신규 코드 20230420  (noscript) -->
+	<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PXBGG5H" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+	<!-- End Google Tag Manager (noscript) -->
+
+<div class="new-wrap">
+<script type="text/javascript">
+//<![CDATA[
+ 
+	function MM_swapImgRestoreM2020() { //v3.0
+	  var i,x,a=document.MM_sr; for(i=0;a&&i<a.length&&(x=a[i])&&x.oSrc;i++) x.src=x.oSrc;
+	}
+	function MM_preloadImages2020() { //v3.0
+	  var d=document; if(d.images){ if(!d.MM_p) d.MM_p=new Array();
+		var i,j=d.MM_p.length,a=MM_preloadImages2020.arguments; for(i=0; i<a.length; i++)
+		if (a[i].indexOf("#")!=0){ d.MM_p[j]=new Image; d.MM_p[j++].src=a[i];}}
+	}
+
+	function MM_findObj20(n, d) { //v4.01
+	  var p,i,x;  if(!d) d=document; if((p=n.indexOf("?"))>0&&parent.frames.length) {
+		d=parent.frames[n.substring(p+1)].document; n=n.substring(0,p);}
+	  if(!(x=d[n])&&d.all) x=d.all[n]; for (i=0;!x&&i<d.forms.length;i++) x=d.forms[i][n];
+	  for(i=0;!x&&d.layers&&i<d.layers.length;i++) x=MM_findObj20(n,d.layers[i].document);
+	  if(!x && d.getElementById) x=d.getElementById(n); return x;
+	}
+
+	function MM_swapImageM2020() { //v3.0
+	  var i,j=0,x,a=MM_swapImageM2020.arguments; document.MM_sr=new Array; for(i=0;i<(a.length-2);i+=3)
+	   if ((x=MM_findObj20(a[i]))!=null){document.MM_sr[j++]=x; if(!x.oSrc) x.oSrc=x.src; x.src=a[i+2];}
+	}
+ 
+//]]>
+</script>
+
+
+<style type="text/css">.brdComList{
+	clear:both;
+	table-layout:fixed;
+	border-collapse:collapse;
+	border:0;
+	border-spacing:0;
+	border-top:1px solid #d8d8d8;
+}
+.brdComList thead th.cell{
+	height:28px;
+	padding:0;
+	border:0;
+	border-right:hidden;
+	border-left:hidden;
+	border-bottom:1px solid #ededed;
+	background:#f6f6f6;
+}
+.brdComList thead	th.lastCell{
+	background-position:left top;
+}
+.brdComList tbody	td.cell{
+	padding:0;
+	border:0;
+	border-right:hidden;
+	border-left:hidden;
+	padding:6px 0px;
+	background-color:#fff;
+	border-bottom:1px solid #f2f2f2;
+	text-align:center;
+	vertical-align:middle;
+}
+.brdComList tbody	td.data{
+	padding:6px 10px;
+	text-align:left;
+}
+.brdComList tbody	td.cell	img{
+	vertical-align:middle;
+}
+.tb_info{
+	border:#fff;
+}
+.btn_close{
+	text-align:right;
+}
+.tb_info{
+	border:#fff;
+}
+.btn_close{
+	text-align:right;
+}
+</style>
+<script language="javascript"> 
+ 
+var old_sid25 = ""; 
+function swapimg25() { 
+   var table = document.getElementById("mytable");  
+   var cells = table.getElementsByTagName("td");    
+   cells.item(0).childNodes[1].innerHTML = "";     
+   cells.item(2).childNodes[1].innerHTML = "";     
+   cells.item(4).childNodes[1].innerHTML = ""; 
+} 
+function MenuClick25(sid,myimg) 
+{ 
+   if(old_sid25 != sid) 
+   { 
+      if(old_sid25 != "") 
+      { 
+         $('#'+old_sid25).stop().slideUp(); 
+      } 
+      $('#'+sid).stop().slideDown(); 
+      old_sid25 = sid; 
+      //myimg.childNodes[1].innerHTML = ""; 
+   } 
+   else
+   { 
+      $('#'+sid).stop().slideUp(); 
+      old_sid = ""; 
+      //myimg.childNodes[1].innerHTML = ""; 
+   } 
+} 
+  
+</script>
+<!-- accessibilityMenu -->
+<div id="accessibilityMenu">
+	<h2>바로가기 메뉴</h2>
+	
+		
+		
+		<ul>
+			<li><a href="#gnb">대메뉴 바로가기</a></li>
+			<li><a href="#leftMenu">서브 메뉴 바로가기</a></li>
+			<li><a href="#contentColumn">컨텐츠 바로가기</a></li>
+			<li><a href="#extra">기타메뉴 바로가기</a></li>
+		</ul>
+		
+	
+
+	<h2>단축키 목록</h2>
+	<ul>
+		<li>S : 통합검색 검색어 입력 텍스트박스</li>
+	</ul>
+</div>
+<!--// accessibilityMenu -->
+
+
+	
+	<style type="text/css">
+		.wrap .logoTop .dept {margin-top:8px !important;}
+		.wrap .logoTop .logoCiEng + .dept {margin-top:6px !important;}
+	</style>
+	<div id="header">
+
+		<div class="wrap">
+	
+			<h1 class="logoTop">
+				
+				<a href="/" target="_blank" title="새창 열림" class="logoCi">
+					<img src="/dept/images/new2015/common/header/logoTop_ko.png?ver='2'" alt="SMC 삼성서울병원" />
+				</a>
+				
+				
+				
+				<a href="/dept/main/index.do?DP_CODE=DD2" class="dept">
+					
+					
+						<span class="txt">영양팀</span>
+					
+				</a>
+			</h1>
+		
+			<div class="header-right">
+				
+				<span class="section-lang">
+					
+					
+					
+					
+					
+				</span>
+				
+				
+				
+				<form class="headerSearch" name="searchForm" action="http://www.samsunghospital.com/home/search/search.do" target="_blank" method="get" >
+					
+						<div class="display">
+							<input type="text" id="totalSearchWord" accesskey="s" name="query" class="inputBox" title="검색어를 입력하세요" />
+							<input type="submit" value="검색하기" class="btn-submit" />
+						</div>
+						
+						<span class="btn-show"><em>검색창 열기 닫기</em></span>
+						
+						
+				</form>
+				
+				
+				
+				
+					<div class="section-login">
+						
+							<a href="/dept/member/login.do?DP_CODE=DD2" class="before">로그인</a>
+						
+						
+					</div>
+				
+				
+				
+			</div>
+		</div>
+			
+		
+		
+		<div id="gnb">
+		
+		
+			<div class="bg">
+				<ol class="clearfix">
+				
+				
+				
+				
+					<li>
+						
+						
+							<a class="gnb1DepthAnchor" href="/dept/main/index.do?DP_CODE=DD2&amp;MENU_ID=001">부서소개</a>
+						
+							
+							
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+										
+									
+									<div class="gnb2Depth">
+										<ul>
+									
+										
+									
+										
+											
+											
+											
+												<li><a href="/dept/main/index.do?DP_CODE=DD2&amp;MENU_ID=001001"  >인사말</a></li>
+											
+										
+									
+										
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+										
+									
+										
+									
+										
+											
+											
+											
+												<li><a href="/dept/main/index.do?DP_CODE=DD2&amp;MENU_ID=001002"  >급식영양서비스</a></li>
+											
+										
+									
+										
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+										
+									
+										
+									
+										
+											
+											
+											
+												<li><a href="/dept/main/index.do?DP_CODE=DD2&amp;MENU_ID=001003"  >임상영양서비스</a></li>
+											
+										
+									
+										
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+										
+									
+										
+									
+										
+											
+											
+											
+												<li><a href="/dept/main/index.do?DP_CODE=DD2&amp;MENU_ID=001045"  >관련사이트</a></li>
+											
+										
+									
+										
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+								
+								</ul>
+								</div>
+								
+							
+						
+					</li>
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+					<li>
+						
+						
+							<a class="gnb1DepthAnchor" href="/dept/main/index.do?DP_CODE=DD2&amp;MENU_ID=002">식사요법</a>
+						
+							
+							
+								
+									
+								
+									
+								
+									
+								
+									
+								
+										
+									
+									<div class="gnb2Depth">
+										<ul>
+									
+										
+									
+										
+											
+											
+											
+												<li><a href="/dept/main/index.do?DP_CODE=DD2&amp;MENU_ID=002049"  >질환별 영양관리</a></li>
+											
+										
+									
+										
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+										
+									
+										
+									
+										
+											
+											
+											
+												<li><a href="/dept/main/index.do?DP_CODE=DD2&amp;MENU_ID=002052"  >암환자 영양관리</a></li>
+											
+										
+									
+										
+									
+								
+									
+								
+									
+								
+										
+									
+										
+									
+										
+											
+											
+											
+												<li><a href="/dept/main/index.do?DP_CODE=DD2&amp;MENU_ID=002053"  >소아 영양관리</a></li>
+											
+										
+									
+										
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+								
+								</ul>
+								</div>
+								
+							
+						
+					</li>
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+					<li>
+						
+						
+							<a class="gnb1DepthAnchor" href="/dept/main/index.do?DP_CODE=DD2&amp;MENU_ID=005">영양교육실</a>
+						
+							
+							
+								
+										
+									
+									<div class="gnb2Depth">
+										<ul>
+									
+										
+									
+										
+											
+											
+											
+												<li><a href="/dept/main/index.do?DP_CODE=DD2&amp;MENU_ID=005039"  >영양 교육실안내</a></li>
+											
+										
+									
+										
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+										
+									
+										
+									
+										
+											
+											
+											
+												<li><a href="/dept/main/index.do?DP_CODE=DD2&amp;MENU_ID=005040"  >본원 교육실</a></li>
+											
+										
+									
+										
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+										
+									
+										
+									
+										
+											
+											
+											
+												<li><a href="/dept/main/index.do?DP_CODE=DD2&amp;MENU_ID=005041"  >암병원 교육실</a></li>
+											
+										
+									
+										
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+								
+								</ul>
+								</div>
+								
+							
+						
+					</li>
+				
+				
+				
+				
+				
+				
+				
+				
+				
+					<li>
+						
+						
+							<a class="gnb1DepthAnchor" href="/dept/main/index.do?DP_CODE=DD2&amp;MENU_ID=006">교육제도</a>
+						
+							
+							
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+										
+									
+									<div class="gnb2Depth">
+										<ul>
+									
+										
+									
+										
+											
+											
+											
+												<li><a href="/dept/main/index.do?DP_CODE=DD2&amp;MENU_ID=006043"  >임상영양사실습교육</a></li>
+											
+										
+									
+										
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+								
+								</ul>
+								</div>
+								
+							
+						
+					</li>
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				</ol>
+			</div>
+		</div>
+		<script type="text/javascript">
+		//<![CDATA[
+
+			$(document).ready(function(){
+			
+			gnbTemplate2();//세로펼침
+			
+			})
+		//]]>
+		</script><noscript></noscript>
+		<!--// gnb -->
+			
+		</div>
+
+	
+
+
+
+<!--// *** end of #topSection *** -->
+
+<p class="printCopyright" style="display:none">
+	아래의 저작물은 삼성서울병원의 동의없이 무단으로 사용할 경우 법적 책임을 지게될 수 있습니다. 
+</p>
+<form name="form_data" method="GET">
+<input type="hidden" name="sDpCode" value="DD2" />
+<input type="hidden" name="sDpType" value="O" />
+</form>
+<script type="text/javascript">
+//<![CDATA[
+	//extraMenu();
+
+		
+	
+	//function	quickReserve()	{
+	//	location.href='/dept/member/login.do?DP_CODE=DD2';
+	//}
+	
+	
+	
+	function quickReserve(){
+		
+			
+			goLogin();
+						
+			
+		
+				
+	}
+		
+		function popReservation(){		
+			var sf = document.form_data;
+			sf.action = "/home/reservation/onlineReservation.do";			
+			sf.submit();
+				
+				//popupEx("/reservation/onlineReservation.do", 980,700,'Y');
+				//popupEx('/mypage/Reservation.do',970,800,'Y');			
+			
+		}
+		
+		function goLogin(){
+			var sf = document.form_data;
+			location.href='/dept/member/login.do?DP_CODE=DD2';
+			//sf.submit();
+			
+		}//]]>
+</script>
+
+<a href="#top" class="back-to-top1" style="">맨 위로</a>
+
+
+<!--
+	흰색을 위한 wrap 닫는 태그는 dept_bottom.jsp 에 있음 
+ -->
+<div class="bgWhite-wrap">
+
+
+<!-- *** start of #container *** -->
+<div id="container"><a name="container"></a>
+
+
+
+
+	<!-- Start of #leftColumn *** -->
+	<div id="leftColumn">
+		
+		<!--
+		<p class="leftCorp">
+			<a href="#"><img src="/dept/images/button/b_leftCorpLogin.gif" alt="법인로그인" /></a>
+			<a href="#"><img src="/dept/images/button/b_leftCorpLogout.gif" alt="법인로그아웃" /></a>
+		</p>
+		-->
+<!-- left Menu -->
+		<div id="leftMenu">
+			<h2>
+				
+				
+				<em>
+					식사요법
+				</em>
+				
+			</h2>
+			
+			
+			<ul>
+			
+				
+				
+				
+				<li class="on">
+					
+						
+						
+						
+							<a href="/dept/main/index.do?DP_CODE=DD2&amp;MENU_ID=002049"><span>질환별 영양관리</span></a>
+						
+					
+				 
+					
+						
+						
+							
+							
+								<ul class="deptsection_3depth_menu">
+									
+									
+									<li ><a href="http://www.samsunghospital.com/dept/medical/dietarySub01.do?ds_code=D0000815&amp;content_id=623&amp;cPage=1&amp;DP_CODE=DD2&amp;MENU_ID=002049&amp;SW=%B4%E7%B4%A2%BA%B4">당뇨병</a></li>
+									
+									
+									
+									
+									<li ><a href="http://www.samsunghospital.com/dept/medical/dietarySub01.do?ds_code=D0001509&amp;content_id=625&amp;cPage=1&amp;DP_CODE=DD2&amp;MENU_ID=002049&amp;SW=%BA%F1%B8%B8">비만</a></li>
+									
+									
+									
+									
+									<li ><a href="http://www.samsunghospital.com/dept/medical/dietarySub01.do?ds_code=D0002717&amp;content_id=630&amp;cPage=1&amp;DP_CODE=DD2&amp;MENU_ID=002049&amp;SW=%BD%C9%C7%F7%B0%FC+">심혈관질환</a></li>
+									
+									
+									
+									
+									<li ><a href="http://www.samsunghospital.com/dept/medical/dietarySub01.do?ds_code=D0002376&amp;content_id=627&amp;cPage=1&amp;DP_CODE=DD2&amp;MENU_ID=002049&amp;SW=%BC%D2%C8%AD%B1%E2">소화기질환</a></li>
+									
+									
+									
+									
+									<li ><a href="http://www.samsunghospital.com/dept/medical/dietarySub01.do?ds_code=D0004316&amp;content_id=629&amp;cPage=1&amp;DP_CODE=DD2&amp;MENU_ID=002049&amp;SW=%BD%C5%C0%E5%C1%FA%C8%AF">신장질환</a></li>
+									
+									
+									
+									
+									<li ><a href="http://www.samsunghospital.com/dept/medical/dietarySub01.do?ds_code=D0004352&amp;content_id=628&amp;cPage=1&amp;DP_CODE=DD2&amp;MENU_ID=002049&amp;SW=%BD%C5%B0%E6%B0%E8%C1%FA%C8%AF">신경계질환</a></li>
+									
+									
+									
+									
+									<li ><a href="http://www.samsunghospital.com/dept/medical/dietarySub01.do?ds_code=D0000275&amp;content_id=610&amp;cPage=1&amp;DP_CODE=DD2&amp;MENU_ID=002049&amp;SW=%B0%F1%B4%D9%B0%F8%C1%F5">골다공증</a></li>
+									
+									
+									
+									
+									<li ><a href="http://www.samsunghospital.com/dept/medical/dietarySub01.do?ds_code=D0001380&amp;content_id=624&amp;cPage=1&amp;DP_CODE=DD2&amp;MENU_ID=002049&amp;SW=%BA%AF%BA%F1">변비</a></li>
+									
+									
+									
+									
+									<li ><a href="http://www.samsunghospital.com/dept/medical/dietarySub01.do?ds_code=D0001534&amp;content_id=626&amp;cPage=1&amp;DP_CODE=DD2&amp;MENU_ID=002049&amp;SW=%BA%F3%C7%F7">빈혈</a></li>
+									
+									
+									
+									
+									<li ><a href="http://www.samsunghospital.com/dept/medical/dietarySub01.do?ds_code=D0001653&amp;content_id=631&amp;cPage=1&amp;DP_CODE=DD2&amp;MENU_ID=002049&amp;SW=%BF%E4%B7%CE%B0%E1%BC%AE">요로결석</a></li>
+									
+									
+									
+									
+									<li ><a href="http://www.samsunghospital.com/dept/medical/dietarySub01.do?ds_code=D0003385&amp;content_id=617&amp;cPage=1&amp;DP_CODE=DD2&amp;MENU_ID=002049&amp;SW=%C5%EB%C7%B3">통풍</a></li>
+									
+									
+									
+									
+									<li ><a href="http://www.samsunghospital.com/dept/medical/dietarySub01.do?ds_code=D0004678&amp;content_id=1115&amp;cPage=1&amp;DP_CODE=DD2&amp;MENU_ID=002049&amp;SW=%BF%B5%BE%E7">영양집중지원</a></li>
+									
+									
+									
+								</ul>
+							
+						
+					
+				</li>
+				
+				
+				
+				<li >
+					
+						
+						
+						
+							<a href="/dept/main/index.do?DP_CODE=DD2&amp;MENU_ID=002052"><span>암환자 영양관리</span></a>
+						
+					
+				 
+					
+						
+						
+							
+							
+								<ul class="deptsection_3depth_menu">
+									
+									
+									<li ><a href="http://www.samsunghospital.com/dept/medical/dietarySub01.do?ds_code=D0004663&amp;content_id=619&amp;cPage=1&amp;DP_CODE=DD2&amp;MENU_ID=002052&amp;SW=%C7%D7%BE%CF">항암약물치료</a></li>
+									
+									
+									
+									
+									<li ><a href="http://www.samsunghospital.com/dept/medical/dietarySub01.do?ds_code=D0003786&amp;content_id=614&amp;cPage=1&amp;DP_CODE=DD2&amp;MENU_ID=002052&amp;SW=%B9%E6%BB%E7%BC%B1+%C4%A1%B7%E1">방사선치료</a></li>
+									
+									
+									
+									
+									<li ><a href="http://www.samsunghospital.com/dept/medical/dietarySub01.do?ds_code=D0001709&amp;content_id=622&amp;cPage=1&amp;DP_CODE=DD2&amp;MENU_ID=002052&amp;SW=%C0%A7%BE%CF">위암</a></li>
+									
+									
+									
+									
+									<li ><a href="http://www.samsunghospital.com/dept/medical/dietarySub01.do?ds_code=D0000874&amp;content_id=612&amp;cPage=1&amp;DP_CODE=DD2&amp;MENU_ID=002052&amp;SW=%B4%EB%C0%E5%BE%CF">대장암</a></li>
+									
+									
+									
+									
+									<li ><a href="http://www.samsunghospital.com/dept/medical/dietarySub01.do?ds_code=D0000093&amp;content_id=608&amp;cPage=1&amp;DP_CODE=DD2&amp;MENU_ID=002052&amp;SW=%B0%A3%BE%CF">간암</a></li>
+									
+									
+									
+									
+									<li ><a href="http://www.samsunghospital.com/dept/medical/dietarySub01.do?ds_code=D0001742&amp;content_id=620&amp;cPage=1&amp;DP_CODE=DD2&amp;MENU_ID=002052&amp;SW=%C0%AF%B9%E6%BE%CF">유방암</a></li>
+									
+									
+									
+									
+									<li ><a href="http://www.samsunghospital.com/dept/medical/dietarySub01.do?ds_code=D0003490&amp;content_id=618&amp;cPage=1&amp;DP_CODE=DD2&amp;MENU_ID=002052&amp;SW=%C6%F3%BE%CF">폐암</a></li>
+									
+									
+									
+									
+									<li ><a href="http://www.samsunghospital.com/dept/medical/dietarySub01.do?ds_code=D0002505&amp;content_id=840&amp;cPage=1&amp;DP_CODE=DD2&amp;MENU_ID=002052&amp;SW=%BD%C4%B5%B5%BE%CF">식도암</a></li>
+									
+									
+									
+									
+									<li ><a href="http://www.samsunghospital.com/dept/medical/dietarySub01.do?ds_code=D0003195&amp;content_id=621&amp;cPage=1&amp;DP_CODE=DD2&amp;MENU_ID=002052&amp;SW=%C3%E9%C0%E5%BE%CF">췌장암</a></li>
+									
+									
+									
+									
+									<li ><a href="http://www.samsunghospital.com/dept/medical/dietarySub01.do?ds_code=D0002073&amp;content_id=616&amp;cPage=1&amp;DP_CODE=DD2&amp;MENU_ID=002052&amp;SW=%C0%FC%B8%B3%BC%B1%BE%CF">전립선암</a></li>
+									
+									
+									
+									
+									<li ><a href="http://www.samsunghospital.com/dept/medical/dietarySub01.do?ds_code=D0000130&amp;content_id=609&amp;cPage=1&amp;DP_CODE=DD2&amp;MENU_ID=002052&amp;SW=%B0%A9%BB%F3%BC%B1%BE%CF">갑상선암</a></li>
+									
+									
+									
+									
+									<li ><a href="http://www.samsunghospital.com/dept/medical/dietarySub01.do?ds_code=D0003789&amp;content_id=632&amp;cPage=1&amp;DP_CODE=DD2&amp;MENU_ID=002052&amp;SW=%C7%F7%BE%D7%BE%CF">혈액암</a></li>
+									
+									
+									
+									
+									<li ><a href="http://www.samsunghospital.com/dept/medical/dietarySub01.do?ds_code=D0000019&amp;content_id=613&amp;cPage=1&amp;DP_CODE=DD2&amp;MENU_ID=002052&amp;SW=%B5%CE%B0%E6%BA%CE%BE%CF">두경부암</a></li>
+									
+									
+									
+									
+									<li ><a href="http://www.samsunghospital.com/dept/medical/dietarySub01.do?ds_code=D0004664&amp;content_id=615&amp;cPage=1&amp;DP_CODE=DD2&amp;MENU_ID=002052&amp;SW=%BE%CF%BF%B9%B9%E6+">암예방 권장사항</a></li>
+									
+									
+									
+								</ul>
+							
+						
+					
+				</li>
+				
+				
+				
+				<li >
+					
+						
+						
+						
+							<a href="/dept/main/index.do?DP_CODE=DD2&amp;MENU_ID=002053"><span>소아 영양관리</span></a>
+						
+					
+				 
+					
+						
+						
+							
+							
+								<ul class="deptsection_3depth_menu">
+									
+									
+									<li ><a href="http://www.samsunghospital.com/dept/medical/dietarySub01.do?ds_code=D0004668&amp;content_id=604&amp;cPage=1&amp;DP_CODE=DD2&amp;MENU_ID=002053&amp;SW=%BC%D2%BE%C6%B4%E7%B4%A2">소아당뇨</a></li>
+									
+									
+									
+									
+									<li ><a href="http://www.samsunghospital.com/dept/medical/dietarySub01.do?ds_code=D0004667&amp;content_id=605&amp;cPage=1&amp;DP_CODE=DD2&amp;MENU_ID=002053&amp;SW=%BC%D2%BE%C6%BA%F1%B8%B8">소아비만</a></li>
+									
+									
+									
+									
+									<li ><a href="http://www.samsunghospital.com/dept/medical/dietarySub01.do?ds_code=D0002717&amp;content_id=1118&amp;cPage=1&amp;DP_CODE=DD2&amp;MENU_ID=002053&amp;searchKey=%A4%B5&amp;hsts=%BB%E7&amp;hste=%BE%C6">심혈관계 질환</a></li>
+									
+									
+									
+									
+									<li ><a href="http://www.samsunghospital.com/dept/medical/dietarySub01.do?ds_code=D0004316&amp;content_id=1117&amp;cPage=1&amp;DP_CODE=DD2&amp;MENU_ID=002053&amp;searchKey=%A4%B5&amp;hsts=%BB%E7&amp;hste=%BE%C6">소아 신장질환</a></li>
+									
+									
+									
+									
+									
+									<li ><a href="/dept/main/index.do?DP_CODE=DD2&amp;MENU_ID=002053156">소아암</a></li>
+									
+									
+									
+									<li ><a href="http://www.samsunghospital.com/dept/medical/dietarySub01.do?ds_code=D0004665&amp;content_id=607&amp;cPage=1&amp;DP_CODE=DD2&amp;MENU_ID=002053&amp;SW=%BC%BA%C0%E5%BA%CE%C0%FC">성장부전</a></li>
+									
+									
+									
+									
+									<li ><a href="http://www.samsunghospital.com/dept/medical/dietarySub01.do?ds_code=D0004669&amp;content_id=602&amp;cPage=1&amp;DP_CODE=DD2&amp;MENU_ID=002053&amp;SW=%BE%CB%B7%B9%B8%A3%B1%E2">식품 알레르기</a></li>
+									
+									
+									
+									
+									<li ><a href="http://www.samsunghospital.com/dept/medical/dietarySub01.do?ds_code=D0001703&amp;content_id=1116&amp;cPage=1&amp;DP_CODE=DD2&amp;MENU_ID=002053&amp;SW=%C0%A7%BD%C4%B5%B5+">위식도 역류</a></li>
+									
+									
+									
+									
+									<li ><a href="http://www.samsunghospital.com/dept/medical/dietarySub01.do?ds_code=D0004666&amp;content_id=606&amp;cPage=1&amp;DP_CODE=DD2&amp;MENU_ID=002053&amp;SW=%B4%EB%BB%E7%C0%CC%BB%F3">대사이상</a></li>
+									
+									
+									
+									
+									<li ><a href="http://www.samsunghospital.com/dept/medical/dietarySub01.do?ds_code=D0004671&amp;content_id=600&amp;cPage=1&amp;DP_CODE=DD2&amp;MENU_ID=002053&amp;SW=%C4%C9%C5%E6%BD%C4">케톤식</a></li>
+									
+									
+									
+									
+									
+									<li ><a href="/dept/main/index.do?DP_CODE=DD2&amp;MENU_ID=002053162">유미흉</a></li>
+									
+									
+									
+									<li ><a href="http://www.samsunghospital.com/dept/medical/dietarySub01.do?ds_code=D0004670&amp;content_id=601&amp;cPage=1&amp;DP_CODE=DD2&amp;MENU_ID=002053&amp;SW=%BF%B5%C0%AF%BE%C6+%BF%B5%BE%E7">영유아 영양</a></li>
+									
+									
+									
+								</ul>
+							
+						
+					
+				</li>
+				
+				
+			</ul>
+			
+		</div>
+		
+		
+		
+		
+		<!--// left Menu -->
+	</div>
+
+	<hr class="section" />
+	<!--// End of #leftColumn *** -->
+
+
+	<!-- Start of #contentColumn *** -->
+	<div id="contentColumn"><a name="contentColumn"></a>
+		
+
+
+		<!-- 비주얼 -->
+		
+		<div class="subVisual">
+			
+				
+				<img src="/upload/dept/DD2/1623307393955_0039206.jpg" alt="이미지" />
+
+				<!-- 
+				<img src="/upload/dept/DD2/1623307393955_0039206.jpg" alt="1623307393955_0039206.jpg" />
+				 -->
+			
+			
+		</div>
+		
+		<!--// 비주얼 -->
+
+
+		<!-- Page Info -->
+		<div id="pageInfo">
+			
+
+
+			<div id="location">
+				<span>현재 페이지 위치 :</span>
+				<a href="/dept/main/index.do?DP_CODE=DD2"><em>영양팀</em></a> &gt;
+				
+				
+					<a href="/dept/main/index.do?DP_CODE=DD2&amp;MENU_ID=002">식사요법</a> &gt;
+					
+					
+				
+					
+				
+					<strong>질환별 영양관리</strong>
+					
+				
+			</div>
+
+
+			<hr class="section" />
+
+			<h2 id="pageTitle">질환별 영양관리</h2>
+		</div>
+		<!--// Page Info -->
+
+		<!-- Content -->
+		<div id="content">
+		<!-- 컨텐츠 내용 *** -->
+
+			<!-- 검색 부분 S -->
+			
+
+
+			
+			<script type="text/javascript">
+			//<![CDATA[
+				function chkForm(sf) {
+					if (sf.SW.value == "질환명을 입력하세요") {
+						sf.SW.value = "";
+					}					
+					if(!chkInput(sf.SW, "질환명(를) 입력해 주시기 바랍니다.")) return false;
+
+					return true;
+				}
+
+				function search_kor(val1, val2, val3) {
+
+					var sf = document.sForm;
+					sf.searchKey.value = val1;
+					sf.hsts.value = val2;
+					sf.hste.value = val3;
+					sf.SW.value = "";
+					sf.submit();
+				}
+
+				function search_eng(val) {
+					var sf = document.sForm;
+					sf.searchKey.value = val;
+					sf.est.value = val;
+					sf.SW.value = "";
+					sf.submit();
+				}	
+			//]]>
+			</script><noscript></noscript>
+			
+			<div class="dietaryFrm">
+				<form name="sForm" action="dietaryMain.do" onsubmit="return chkForm(this)" method="get">
+				<input type="hidden" name="DP_CODE" value="DD2" />
+				<input type="hidden" name="MENU_ID" value="002049" />
+				<input type="hidden" name="searchKey" />
+				<input type="hidden" name="hsts" />
+				<input type="hidden" name="hste" />
+				<input type="hidden" name="est" />
+
+					<fieldset class="fieldset">
+						<legend class="legend">식사요법 용어 검색 폼</legend>
+						<p class="schAreas">
+							<img class="schAreasImg" src="/images/contents/medical/e_dietary01.gif" alt="용어 검색 :" />
+							
+							<input type="text" class="schAreasText" title="용어 입력박스" onfocus="if(this.value=='용어를 입력하세요') this.value=''" onblur="if(this.value=='') this.value='용어를 입력하세요'" name="SW" value="" />
+							<input type="image" class="schAreasSubmit" src="/images/button/b_search_black.gif" alt="검색" />
+						</p>
+						<p class="ex">예) 유방암, 뇌종양, 위암</p>
+					</fieldset>
+				</form>
+
+				<h3>식사요법 인덱스 검색</h3>
+				<ul>
+					<li>
+						<a href="#" onclick="search_kor('ㄱ', '가', '나'); return false;">ㄱ</a>
+						<a href="#" onclick="search_kor('ㄴ', '나', '다'); return false;">ㄴ</a>
+						<a href="#" onclick="search_kor('ㄷ', '다', '라'); return false;">ㄷ</a>
+						<a href="#" onclick="search_kor('ㄹ', '라', '마'); return false;">ㄹ</a>
+						<a href="#" onclick="search_kor('ㅁ', '마', '바'); return false;">ㅁ</a>
+						<a href="#" onclick="search_kor('ㅂ', '바', '사'); return false;">ㅂ</a>
+						<a href="#" onclick="search_kor('ㅅ', '사', '아'); return false;">ㅅ</a>
+						<a href="#" onclick="search_kor('ㅇ', '아', '자'); return false;">ㅇ</a>
+						<a href="#" onclick="search_kor('ㅈ', '자', '차'); return false;">ㅈ</a>
+						<a href="#" onclick="search_kor('ㅊ', '차', '카'); return false;">ㅊ</a>
+						<a href="#" onclick="search_kor('ㅋ', '카', '타'); return false;">ㅋ</a>
+						<a href="#" onclick="search_kor('ㅌ', '타', '파'); return false;">ㅌ</a>
+						<a href="#" onclick="search_kor('ㅍ', '파', '하'); return false;">ㅍ</a>
+						<a href="#" onclick="search_kor('ㅎ', '하', '힣'); return false;">ㅎ</a>
+					</li>
+					<li>
+						<a href="#" onclick="search_eng('A'); return false;">A</a>
+						<a href="#" onclick="search_eng('B'); return false;">B</a>
+						<a href="#" onclick="search_eng('C'); return false;">C</a>
+						<a href="#" onclick="search_eng('D'); return false;">D</a>
+						<a href="#" onclick="search_eng('E'); return false;">E</a>
+						<a href="#" onclick="search_eng('F'); return false;">F</a>
+						<a href="#" onclick="search_eng('G'); return false;">G</a>
+						<a href="#" onclick="search_eng('H'); return false;">H</a>
+						<a href="#" onclick="search_eng('I'); return false;">I</a>
+						<a href="#" onclick="search_eng('J'); return false;">J</a>
+						<a href="#" onclick="search_eng('K'); return false;">K</a>
+						<a href="#" onclick="search_eng('L'); return false;">L</a>
+						<a href="#" onclick="search_eng('M'); return false;">M</a>
+						<a href="#" onclick="search_eng('N'); return false;">N</a>
+						<a href="#" onclick="search_eng('O'); return false;">O</a>
+						<a href="#" onclick="search_eng('P'); return false;">P</a>
+						<a href="#" onclick="search_eng('Q'); return false;">Q</a>
+						<a href="#" onclick="search_eng('R'); return false;">R</a>
+						<a href="#" onclick="search_eng('S'); return false;">S</a>
+						<a href="#" onclick="search_eng('T'); return false;">T</a>
+						<a href="#" onclick="search_eng('U'); return false;">U</a>
+						<a href="#" onclick="search_eng('V'); return false;">V</a>
+						<a href="#" onclick="search_eng('W'); return false;">W</a>
+						<a href="#" onclick="search_eng('X'); return false;">X</a>
+						<a href="#" onclick="search_eng('Y'); return false;">Y</a>
+						<a href="#" onclick="search_eng('Z'); return false;">Z</a>
+					</li>
+				</ul>
+
+				<p class="attention">
+					<img src="/images/contents/medical/e_dietary02.gif" alt="본 식사요법 정보는 삼성서울병원에서 저작권을 소유 하고 있습니다. 무단 배포 시 법적 제재를 받을 수 있습니다" />
+				</p>
+			</div>
+
+			<div class="medicalWordResult">
+				
+				
+				
+				
+				<!-- <h3>�索��</h3> -->
+				<h3>당뇨병(DM[Diabete mellitus])</h3>
+				
+
+
+			
+			<script type="text/javascript">
+			//<![CDATA[
+				function sendMail() {
+					popup("/medical/sandMail.do", 650, 400, 0);
+				}
+				
+				function addBook() {	//	건강북에 항목 추가 
+					window.open('','bookPop','width=460, height=270');
+					document.bookForm.action = "/medical/addBook.do";
+					document.bookForm.target = "bookPop";
+					document.bookForm.submit();
+				}
+				
+				window.onload  = function() {
+					document.bookForm.url.value = location.href.split("?")[0];
+				}
+			//]]>
+			</script><noscript></noscript>
+				
+				<p class="btn">
+					<img src="/images/button/b_print_bg.gif" onclick="window.print();" alt="인쇄하기" />
+					<a href="#" onclick="sendMail(); return false;"><img src="/images/button/b_mail_bg.gif" alt="메일발송" /></a>
+					<a href="#" onclick="addBook(); return false;"><img src="/images/button/b_book_bg.gif" alt="건강 Ebook 담기" /></a>
+				</p>
+				
+				<!-- 건강북 담기 폼 -->
+				<form name="bookForm" action="/medical/addBook.do" method="post" target="bookPop" >
+					<input type="hidden" name="url" value=""/>
+					<input type="hidden" name="isEdit" value="N"/>
+					<input type="hidden" name="searchKey" />
+					<input type="hidden" name="hsts" />
+					<input type="hidden" name="hste" />
+					<input type="hidden" name="est" />
+					<input type="hidden" name="SW" />
+					<input type="hidden" name="type" value=""/>
+					<input type="hidden" name="ds_code" value="D0000815"/>
+					<input type="hidden" name="content_id" value="623"/>
+				</form>
+				
+
+			</div>
+			<!-- 검색 부분 E -->
+
+			<ul class="diseaseTab">
+				<li class="information"><a href="#informationMenu"><img src="/images/tab/a_disease07.gif" alt="주요정보" /></a></li>
+				<li><a href="dietarySub01.do?&amp;DP_CODE=DD2&amp;MENU_ID=002049&amp;SW=%EF%BF%BD%E7%B4%A2%EF%BF%BD%EF%BF%BD&amp;ds_code=D0000815"><img src="/images/tab/a_disease06_on.gif" alt="식사요법" /></a></li>
+				<li><a href="dietarySub02.do?&amp;DP_CODE=DD2&amp;MENU_ID=002049&amp;SW=%EF%BF%BD%E7%B4%A2%EF%BF%BD%EF%BF%BD&amp;ds_code=D0000815"><img src="/images/tab/a_disease01_off.gif" alt="질환정보" /></a></li>
+				<li><a href="dietarySub03.do?&amp;DP_CODE=DD2&amp;MENU_ID=002049&amp;SW=%EF%BF%BD%E7%B4%A2%EF%BF%BD%EF%BF%BD&amp;ds_code=D0000815"><img src="/images/tab/a_disease02_off.gif" alt="진료정보" /></a></li>
+				<li><a href="dietarySub04.do?&amp;DP_CODE=DD2&amp;MENU_ID=002049&amp;SW=%EF%BF%BD%E7%B4%A2%EF%BF%BD%EF%BF%BD&amp;ds_code=D0000815"><img src="/images/tab/a_disease03_off.gif" alt="건강정보" /></a></li>
+				<li><a href="dietarySub05.do?&amp;DP_CODE=DD2&amp;MENU_ID=002049&amp;SW=%EF%BF%BD%E7%B4%A2%EF%BF%BD%EF%BF%BD&amp;ds_code=D0000815"><img src="/images/tab/a_disease04_off.gif" alt="검사정보" /></a></li>
+				<li><a href="dietarySub06.do?&amp;DP_CODE=DD2&amp;MENU_ID=002049&amp;SW=%EF%BF%BD%E7%B4%A2%EF%BF%BD%EF%BF%BD&amp;ds_code=D0000815"><img src="/images/tab/a_disease05_off.gif" alt="관련정보" /></a></li>
+			</ul>
+
+			<!-- 주요정보 레이어 -->
+			
+
+
+			<!-- 주요정보 레이어 -->
+			<div id="informationMenu">
+				<h3><img src="/images/contents/medical/e_informationMenu01.gif" alt="주요정보" /></h3>
+				<p class="close"><img src="/images/contents/medical/e_informationMenu_close.gif" alt="닫기" /></p>
+				
+				
+				
+				
+				
+			</div>
+			<!--// 주요정보 레이어 -->
+			<script type="text/javascript">
+			//<![CDATA[
+				$("#informationMenu").hide();
+				$(".diseaseTab .information a").click(function()	{
+					$("#informationMenu").fadeIn(700);
+					return false;
+				});
+				$("#informationMenu .close img").click(function()	{
+					$("#informationMenu").fadeOut(700);
+				});
+			//]]>
+			</script><noscript></noscript>
+			<!--// 주요정보 레이어 -->
+
+			<h3 class="medicalSubH3">식사요법</h3>
+
+			<ul class="medicalSubTab">
+			
+			</ul>
+
+			<div class="viewBrdContents editorContents">
+			
+				<p style="text-align: right"><span style="font-size: 15px">영양팀 &gt; 질환별 영양관리 &gt; 당뇨병</span></p>
+<h1 class="editorH1">식사요법</h1>
+<h2 class="editorH2">당뇨병이란?</h2>
+<div class="editorDivision2">당뇨병은 우리 몸을 움직이는데 필요한 포도당을 세포 내로 넣어 주는 인슐린이 부족하거나, 제대로 기능을 하지 못하여 음식으로부터 얻어진 포도당을 에너지로 사용할 수 없게 되어 혈액 속의 포도당(혈당)이 비정상적으로 상승되는 질환을 말합니다.</div>
+<h2 class="editorH2">당뇨병의 영양관리</h2>
+<div class="editorDivision2">- 정상적인 혈당수준 유지<br />
+- 당뇨로 인한 합병증 예방 및 최소화<br />
+- 실생활에서의 당뇨병 자기관리 강화</div>
+<h2 class="editorH2">당뇨병 식사요법</h2>
+<div class="editorDivision2">당뇨식은 &quot;나에게 알맞은 양을, 골고루, 규칙적으로 섭취하는 건강식&quot;입니다.<br />
+<br />
+1) 나에게 알맞은 열량을 섭취하세요<br />
+: 당뇨식으로 규정되어있는 식사는 없습니다. 모든 사람이 키와 몸무게, 나이가 모두 다르듯이 당뇨인들은 자신의 표준체중에 맞추어 적절한 열량을 산정하고 이에 맞게 섭취하는 것입니다.<br />
+2) 영양소를 균형있게 섭취하세요<br />
+: 균형있는 섭취란 처방된 열량 안에서 곡류군, 어육류군, 채소군, 지방군, 우유군, 과일군의 6가지 식품군을 골고루 섭취하는 것을 말합니다.<br />
+3) 규칙적으로 식사하세요<br />
+: 정상적인 혈당조절을 위해 식사시간 및 식사량을 항상 규칙적으로 유지해야 합니다.</div>
+<h2 class="editorH2">당뇨 식사요법에서의 주의할 점</h2>
+<div class="editorDivision2">1) 섬유소를 충분히 섭취하세요<br />
+2) 염분섭취를 줄이세요<br />
+3) 콜레스테롤 섭취를 줄이세요<br />
+4) 포화지방산의 섭취를 줄이세요</div>
+<h1 class="editorH1">식사계획과 식품교환표</h1>
+<div class="editorDivision1">나에게 알맞은 식사량을 맞추어 먹더라도 어느 한두 가지 음식으로만 먹게 되면 영양적인 균형이 깨지기 쉽습니다. 따라서 알맞은 양을 먹되 여러 가지 음식을 골고루 먹어야 하는데, 이를 위해서 식품교환표를 이용합니다. 식품교환표를 이용하여 하루 3끼의 식사와 간식으로 균등하게 배분하여 먹는 것이 중요합니다.</div>
+<h2 class="editorH2">식사 계획</h2>
+<div class="editorDivision2">모든 사람은 자신에게 맞는 적절한 열량을 섭취하게 될 때 영양 과잉이나 영양 불량이 되지 않고 건강할 수 있습니다. 나에게 맞는 적절한 열량을 찾아봅시다.</div>
+<h3 class="editorH3">나에게 적절한 열량 계산법</h3>
+<h4 class="editorH4">표준체중(kg)</h4>
+<div class="editorDivision4">남자의 경우 : 키 (m) 의 제곱 &times; 22<br />
+여자의 경우 : 키 (m) 의 제곱 &times; 21</div>
+<h4 class="editorH4">1일 총열량 계산</h4>
+<div class="editorDivision4">가벼운 활동 : 표준체중 (Kg) &times; 25 ~ 30 kcal 예) 사무실, 전문직 <br />
+중증도 활동 : 표준체중 (Kg) &times; 30 ~ 35 kcal 예) 주부, 학생<br />
+심한 활동 : 표준체중 (Kg) &times; 35 ~ 40 kcal 예) 운동선수, 노동자</div>
+<h2 class="editorH2">식품교환표</h2>
+<div class="editorDivision2">우리가 먹는 식품들을 영양소가 비슷한 것끼리 모아서 곡류군, 어육류군, 채소군, 지방군, 우유군, 과일군의 6가지 식품군으로 분류한 것입니다. 따라서 각 식품군에 속한 것들끼리는 영양소가 비슷하여 몸 안에서 서로 비슷한 역할을 하므로 바꾸어(교환하여) 먹을 수 있습니다. 예를 들어, 밥 대신 국수를, 생선 대신 고기를 바꾸어 먹어도 영양소가 비슷하기 때문에 가능하며, 이러한 방법을 익히는 도구가 바로 식품교환표입니다.<br />
+<span style="color: #ff0000">&nbsp; </span></div>
+<h2 class="editorH2">교환단위란</h2>
+<div class="editorDivision2">식품교환표에서 같은 식품군 안에 있는 식품들끼리 서로 바꾸어 먹을 수 있습니다. 이때 영양소 함량이 비슷하고 칼로리(열량)가 같은 양끼리 맞추어 바꿔야 하는데 이것을 식품의 &quot;1교환단위&quot;라고 합니다. 따라서 같은 식품군 내의 각 식품의 1교환단위는 그 중량이 서로 다르더라도 같은 칼로리(열량)와 영양소가 들어 있습니다. 다음은 각 칼로리별 교환단위입니다.<br />
+<table class="editorTable">
+    <tbody>
+        <tr>
+            <td>&nbsp;</td>
+            <td>1400</td>
+            <td>1600</td>
+            <td>1800</td>
+            <td>2000</td>
+            <td>2200</td>
+        </tr>
+        <tr>
+            <td>곡류군</td>
+            <td>7</td>
+            <td>8</td>
+            <td>8</td>
+            <td>10</td>
+            <td>11</td>
+        </tr>
+        <tr>
+            <td>어육류군</td>
+            <td>4</td>
+            <td>5</td>
+            <td>5</td>
+            <td>5</td>
+            <td>6</td>
+        </tr>
+        <tr>
+            <td>채소군</td>
+            <td>7</td>
+            <td>7</td>
+            <td>7</td>
+            <td>7</td>
+            <td>7</td>
+        </tr>
+        <tr>
+            <td>지방군</td>
+            <td>3</td>
+            <td>4</td>
+            <td>4</td>
+            <td>4</td>
+            <td>4</td>
+        </tr>
+        <tr>
+            <td>우유군</td>
+            <td>1</td>
+            <td>1</td>
+            <td>2</td>
+            <td>2</td>
+            <td>2</td>
+        </tr>
+        <tr>
+            <td>과일군</td>
+            <td>1</td>
+            <td>1</td>
+            <td>2</td>
+            <td>2</td>
+            <td>2</td>
+        </tr>
+    </tbody>
+</table>
+</div>
+<h1 class="editorH1">간식과 외식</h1>
+<h2 class="editorH2">간식섭취</h2>
+<div class="editorDivision2">1) 간식을 드셔도 괜찮습니다.<br />
+: 다만 간식도 하루의 식사계획에 포함되어야 하며 식사에서 부족되기 쉬운 영양소를 보충할 수 있는 것으로 선택하는 것이 중요합니다.<br />
+2) 단순당의 섭취는 제한하세요<br />
+: 설탕, 꿀, 초콜릿 등은 단순당이므로 밥이나 국수의 당질보다 흡수가 빠르고 과다섭취로 고혈당이 되기 쉽습니다. 따라서 단순당이 사용되지 않은 것으로 선택하고, 곡류군으로 교환하여 섭취합니다.<br />
+3) 비타민과 무기질이 풍부한 것을 드세요<br />
+: 과일이나 우유는 비타민, 무기질이 풍부할 뿐 아니라 식사계획에 포함된 간식이므로 하루 식사 량 내에서 하루 허용량만큼 권장됩니다.<br />
+4) 자유롭게 드실 수 있는 식품을 이용합니다.<br />
+: 신선한 채소, 해조류, 버섯류나 기름기 없는 국, 곤약, 차류(녹차, 홍차, 블랙커피 등), 다이어트 음료(제로콜라 등)</div>
+<h2 class="editorH2">외식 시</h2>
+<div class="editorDivision2">1) 골고루 먹을 수 있는 식품을 선택하세요<br />
+: 외식 시 먹으려는 음식이 곡류, 어육류, 채소, 지방군이 골고루 갖추어진 메뉴인지 확인합니다. 가급적 양식이나 중식은 피하는 것이 좋습니다.<br />
+2) 식사량을 지키세요<br />
+: 식사계획을 기억하고 그 끼니에 맞는 식사량을 맞추어 먹도록 합니다. 만약 제공되는 식사량이 많다면 덜어내어 식사량을 맞추어야 합니다.<br />
+3) 식사시간을 맞추어 드세요<br />
+: 정상적인 혈당조절 및 저혈당 예방을 위해 식사시간을 규칙적으로 지킵니다. 식사시간이 늦어진다면 우유, 과일, 비스킷 등으로 미리 간단히 요기하여 저혈당에 빠지지 않도록 주의합니다.<br />
+4) 기름기는 가급적 적은 음식으로 선택하세요<br />
+: 기름기가 많은 음식은 열량이 높아 쉽게 체중을 증가시키며, 그로 인해 혈당 및 혈압조절이 어려워집니다. 가능하면 튀김보다는 찜을, 기름기가 많은 소스보다는 열량과 당분이 적은 것을 선택하는 것이 바람직합니다.<br />
+5) 술은 칼로리가 높고 음식을 많이 먹게 될 수 있으므로, 가급적 삼가는 것이 좋으나, 만약 마시게 될 경우에는 1주일에 1회 정도 2잔 이내로 마시는 것이 좋습니다.</div>
+<h1 class="editorH1">합병증</h1>
+<h2 class="editorH2">고혈압을 동반할 경우</h2>
+<div class="editorDivision2">당뇨병이 있을 때는 고혈압 발생율이 비교적 높으며, 고혈압으로 인해 심혈관계 질환 및 신장 질환 등의 합병증이 악화되기 쉽습니다. 일반적인 당뇨 식사원칙을 따르되 다음과 같은 사항을 주의합니다.<br />
+&lt;<a href="/dept/medical/dietarySub01.do?ds_code=D0002717&amp;content_id=630&amp;cPage=1&amp;DP_CODE=DD2&amp;MENU_ID=002049&amp;SW=%BD%C9%C7%F7%B0%FC+">고혈압을 조절하기 위한 식사요법</a>&gt;&nbsp;</div>
+<h2 class="editorH2">고지혈증을 동반할 경우</h2>
+<div class="editorDivision2">당뇨병 환자는 정상인에 비해 혈액 내 콜레스테롤, 중성지방 등이 높은 고지혈증의 발병률이 높습니다. 고지혈증은 동맥경화증의 원인이 되며, 이 후 다양한 합병증을 초래할 수 있습니다. 이런 경우의 식사조절은 당뇨식사와 함께 다음의 식사원칙을 지키도록 합니다.<br />
+&lt;<a href="/dept/medical/dietarySub01.do?ds_code=D0002717&amp;content_id=630&amp;cPage=1&amp;DP_CODE=DD2&amp;MENU_ID=002049&amp;SW=%BD%C9%C7%F7%B0%FC+">고지혈증을 조절하기 위한 식사원칙</a>&gt;&nbsp;</div>
+<h2 class="editorH2">당뇨병성 신증이 있을 때</h2>
+<div class="editorDivision2">당뇨병성 신증은 신장의 모세혈관들이 손상되어 생기는 질환으로 혈중 단백질이 소변으로 나오며(단백뇨) 계속 진행 시 만성신부전 상태가 될 수 있습니다. 또한 신장합병증을 동반할 경우 반드시 영양사와의 상담이 필요합니다.<br />
+&lt;<a href="/dept/medical/dietarySub01.do?ds_code=D0004316&amp;content_id=629&amp;cPage=1&amp;DP_CODE=DD2&amp;MENU_ID=002049&amp;SW=%BD%C5%C0%E5%C1%FA%C8%AF">당뇨병성 신증의 진행을 억제하기 위한 식사원칙</a>&gt;&nbsp;</div>
+<h2 class="editorH2">저혈당 대비</h2>
+<div class="editorDivision2">저혈당은 70mg/dL 이하의 혈당을 말하며 이는 음식섭취가 너무 적거나 식사시간이 지연되거나, 운동량이 과다할 때, 인슐린을 너무 많이 맞거나, 식사를 거른 채 술을 과하게 마실 때 나타날 수 있습니다.<br />
+저혈당의 증상에는 급격한 배고픔, 불안, 흥분, 떨림, 두통, 어지러움, 두근거림, 식은땀 등이 있습니다.이러한 증상이 생기면 즉시 혈당을 측정하고, 저혈당일 경우 응급식품을 섭취합니다. <br />
+<br />
+&lt;저혈당 응급식품&gt;<br />
+<table class="editorTable">
+    <tbody>
+        <tr>
+            <td>단순당 15~20g(저혈당 응급식품)</td>
+        </tr>
+        <tr>
+            <td>설탕 또는 꿀 1숟가락<br />
+            가당 과일쥬스 1/2컵<br />
+            사탕 3~4알<br />
+            요구르트 1병<br />
+            콜라/사이타 1/2캔</td>
+        </tr>
+    </tbody>
+</table>
+</div>
+<h1 class="editorH1">당질계산법&nbsp;</h1>
+<div class="editorDivision1">당질계산법이란&nbsp; 혈당상승에 직접적 영향을 주는 당질(탄수화물)의 섭취량을 조절하는 식사방법으로 매일 일정한 시간에 일정량의 당질을 식사와 간식으로 배분하여 식후 혈당의 변동을 조절하는 것을 말합니다.<br />
+<br />
+&lt;당질식품군과 식품군별 1교환 단위의 당질함량&gt;<br />
+<table class="editorTable">
+    <tbody>
+        <tr>
+            <td>식품군</td>
+            <td>당질식품의 예</td>
+            <td>식품군 1교환단위의 당질함량(g)</td>
+        </tr>
+        <tr>
+            <td>곡류군</td>
+            <td>밥,빵,떡,과자,고구마,감자,옥수수 등 모든 곡류</td>
+            <td>23g</td>
+        </tr>
+        <tr>
+            <td>우유군</td>
+            <td>우유(저지망/일반/무지방 등),요쿠르트,요플레,두유 등</td>
+            <td>11g</td>
+        </tr>
+        <tr>
+            <td>과일군</td>
+            <td>토마토,사과,포도,딸기,바나나,배,감 등 모든 과일류</td>
+            <td>12g</td>
+        </tr>
+    </tbody>
+</table>
+</div>
+<h1 class="editorH1">Q&amp;A</h1>
+<h2 class="editorH2">쌀밥대신 보리밥을 먹으면 밥을 더 많이 먹어도 됩니까?</h2>
+<div class="editorDivision2">보리는 쌀에 비해서 섬유소와 무기질, 단백질이 약간 많이 함유되어있으나, 열량은 쌀과 같으므로 보리밥을 먹는다고 해서 쌀밥보다 더 많이 먹어도 되는 것은 아닙니다. 쌀밥이든 보리밥이든, 나에게 맞는 식사량을 지키는 것이 무엇보다 중요합니다.</div>
+<h2 class="editorH2">당뇨가 있을 때 밀가루 음식은 먹으면 안된다고 하던데요...</h2>
+<div class="editorDivision2">당뇨가 있다고 해서 밀가루 음식을 먹지 못하는 것은 아닙니다. 다만 얼만큼을 먹는지 양이 중요한 것이지요. 대표적인 밀가루 음식으로 식빵의 경우 3장이, 삶은국수는 1공기 반정도가 밥 1공기와 같습니다. 이처럼 적정한 양만 지켜 드신다면 밀가루 음식도 드실 수 있습니다.</div>
+<h2 class="editorH2">당뇨병에는 채소가 좋다는데, 토마토를 많이 먹어도 상관없습니까?</h2>
+<div class="editorDivision2">토마토는 생물학적으로 채소과에 속하나 다른 채소류에 비해 당질함량이 많아서 식품교환표에서는 과일로 분류되어, 채소처럼 많이 섭취 시 혈당을 오르게 합니다.</div>
+<h2 class="editorH2">당뇨병에 맥주나 곡류주, 과일주는 나쁘지만 소주나 위스키는 괜찮지 않나요?</h2>
+<div class="editorDivision2">물론 맥주나 곡류주, 과일주는 다른 술에 비해 당분함량이 높아 혈당을 오르게 하지만, 소주나 위스키는 알코올 함량이 높아 그만큼 열량을 많이 내므로 맥주보다 더 좋을 것이 없습니다. 모든 종류의 술은 이 알코올 성분 때문에 고중성지방혈증을 야기시키며, 간에도 무리를 주므로 가능한 금주하는 것이 좋습니다.</div>
+				
+			</div>
+
+
+		<!--// 컨텐츠 내용 *** -->
+		</div>
+		<!--// Content -->
+	</div>
+	<!--// End of #contentColumn *** -->
+</div>
+
+<hr class="section" />
+<!--// *** end of #container *** -->
+
+
+
+
+
+<!-- *** start of #extra *** -->
+
+
+
+<script type="text/javascript">
+//<![CDATA[
+//quickMenu();
+//]]>
+</script><noscript></noscript>
+
+<script type="text/javascript">
+//<![CDATA[
+	//extraMenu();
+
+	
+	//function	quickReserve()	{
+	//	flexLoad('dpCode=DD2&mode=dept');
+	
+	//}
+	
+	//function	quickReserve()	{
+	//	location.href='/dept/member/login.do?DP_CODE=DD2';
+	//}
+	
+	
+//]]>
+</script><noscript></noscript>
+
+<hr class="section" />
+<!-- *** end of #extra *** -->
+
+
+
+
+
+
+
+
+<!-- *** start of #footer *** -->
+<style type="text/css">
+	#footer .dept-link.dept-link-new .wrap_center_column01 ul {padding-bottom:62px;}
+#footer .inner_center_columnpart:first-child {height:292px}
+
+#footer {}
+#footer .footer-link  a.privacy:before {width:1px; visibility:hidden}
+#footer .footer-link a {padding-top:2px !important;line-height:20px;}
+#footer .footer-link a.privacy {margin-right:-2px; background-color:#fff; border-radius:5px; color:#306ad7; background-image:none; padding-left:8px; padding-right:8px;}
+#footer .footer-link a.privacy_next {background-image:none;}
+</style>
+ <script>
+
+	$(document).ready(function () {
+
+        //var currentHeight = $(window).scrollTop() + 300;  
+
+  var currentHeight = $(window).scrollTop() + ($(window).height() - 100); 
+
+        $(".back-to-top1").css("top", currentHeight);
+
+    })
+	 $(window).scroll(function () {
+
+        var divHeight = $("#container").height();
+var currentHeight = $(window).scrollTop() + ($(window).height() - 100);
+if (divHeight > currentHeight) {
+
+            $(".back-to-top1").animate({ top: currentHeight + "px" }, { queue: false, duration: 300 });
+
+        }
+
+
+
+        else {
+
+            $(".back-to-top1").animate({ top: divHeight + "px" }, { queue: false, duration: 300 });
+
+        }
+
+    });
+
+ </script>
+ <script type="text/javascript">
+ //<![CDATA[
+	$(document).ready(function(){
+		//관리자메뉴에서 '오시는 길'이 레프트 메뉴의 2뎁스메뉴이며 바로아래의있는 3뎁스 메뉴가 오시는 길로 3뎁스 = 2뎁스로 일치하고 3뎁스 오시는길이 '링크'인경우 강제로 클릭해야 이동하게된다. 안그러면 이동하지 않는다. 한편 그냥 2뎁스 오시는길 메뉴가 링크면 문제가 없다. 
+		var locationtxtlink = '오시는 길'
+		var locationtxtlink02 = '오시는길'
+		if ($('#pageTitle').text() == locationtxtlink || $('#pageTitle').text() == locationtxtlink02)
+		{
+			//$('.deptsection_3depth_menu li.on > a').click();
+			setTimeout(function(){	
+				$('#leftMenu  >ul li.on  ul > li.on a')[0].click(); 
+			},100)
+		}
+	});
+ //]]>
+ </script>
+ 
+ 
+
+
+
+
+
+<!--
+	흰색을 위한 wrap 여는 태그는 dept_top.jsp 에 있음 
+ -->
+</div>
+ 
+
+
+
+
+
+
+<style type="text/css">
+	#footer .footerMenu .left li {font-size:11px;}
+</style>
+<div class="bgFooter" style="z-index:400"><!-- 부서 풏터 -->
+	<div id="footer">
+		<div class="footerMenu">
+			<ul class="left">
+				
+				<li><a href="/home/main/index.do" target="_blank">삼성서울병원</a></li>
+				<li><a href="/home/healthMedical/main.do" target="_blank">건강의학센터</a></li>
+				<li><a href="/home/hbv/main.do" target="_blank">심장뇌혈관병원</a></li>
+				<li><a href="/home/cancer/main/index.do" target="_blank">암병원</a></li>
+				<li><a href="/home/proton/main/index.do" target="_blank">양성자치료센터</a></li>
+				<li><a href="/home/recruit/main.do" target="_blank">인재채용</a></li>
+				<li><a href="/home/funerals/main/index.do" target="_blank">장례식장</a></li>
+				<li><a href="https://scholarworks.samsunghospital.com:447" target="_blank">ScholarWorks</a></li>
+			</ul>
+			<!-- 아래 부서호출 패밀리 버튼 두개 신규 생성 2017-06-05 -->
+			<div class="expand-link-new">
+				<button class="btn-expand-outer btn-expand-dept">센터홈페이지</button><!-- 절대엔터치치마시오 --><button class="btn-expand-outer btn-expand-fm">패밀리사이트</button>
+			</div>
+		</div>
+		
+		<!-- <button type="button" class="button-footer-close">부서홈페이지,페밀리사이트,외국어 사이트 닫기</button> -->
+		
+		<div class="outer-link-new">
+			<div class="padding">
+				<div class="dept-link dept-link-new"> 
+						<h3>센터 홈페이지 목록</h3>
+						<a href="#" class="btn_cls_layerlink"><span style="position:absolute;top:-999px;font-size:1px;opacity:0;">레이어 닫기</span></a>
+						<div class="wrap_center_column wrap_center_column01">
+							<h4><a href="/home/cancer/main/index.do" target="_blank">암병원</a></h4>
+							<ul class="first-one">
+								<li><a href="/home/cancer/carecenter/liver.do" target="_blank" title="새창 열림">간암센터</a></li>
+								<li><a href="/home/cancer/carecenter/brainTumor.do" target="_blank" title="새창열림">뇌종양센터</a></li>
+								<li><a href="/home/cancer/carecenter/colorectal.do" target="_blank" title="새창열림">대장암센터</a></li>
+								<li><a href="/home/cancer/carecenter/headNeck.do" target="_blank" title="새창열림">두경부암센터</a></li>
+								<li><a href="/home/cancer/carecenter/gynecologic.do" target="_blank" title="새창열림">부인암센터</a></li>
+								<li><a href="/home/cancer/carecenter/urological.do" target="_blank" title="새창 열림">비뇨암센터</a></li>
+								<li><a href="/home/cancer/carecenter/gastric.do" target="_blank" title="새창 열림">위암센터</a></li>
+								<li><a href="/home/cancer/carecenter/breast.do" target="_blank" title="새창 열림">유방암센터</a></li>
+								<li><a href="/home/cancer/carecenter/cholangioma.do" target="_blank" title="새창 열림">췌장담도암센터</a></li>
+								<li><a href="/home/cancer/carecenter/special.do" target="_blank" title="새창 열림">희귀암센터</a></li>
+								<li><a href="/home/cancer/carecenter/lung.do" target="_blank" title="새창 열림">폐식도암센터</a></li>
+								<li><a href="/home/cancer/carecenter/blood.do" target="_blank" title="새창 열림">혈액암센터</a></li>
+								<li><a href="/dept/main/index.do?DP_CODE=RT" target="_blank" title="새창 열림">방사선종양학과</a></li>
+								<li><a href="/home/proton/main/index.do" target="_blank" title="새창 열림">양성자치료센터</a></li>
+								<li><a href="/home/cancer/carecenter/cure.do" target="_blank" title="새창 열림">암치유센터</a></li>
+								<li><a href="/home/cancer/carecenter/outpatientTreatment.do" target="_blank" title="새창 열림">통원치료센터</a></li>
+								
+							</ul>
+						</div><!-- //wrap_center_column01 -->
+						<div class="wrap_center_column wrap_center_column02">
+							<div class="inner_center_columnpart">
+								<h4><a href="/home/hbv/main.do" target="_blank">심장뇌혈관병원</a></h4>
+								<ul>
+									<li><a href="/home/hbv/center/heart/intro/html.do" target="_blank" title="새창열림">심장센터</a></li>
+									<li><a href="http://www.samsunghospital.com/dept/main/index.do?DP_CODE=cardio" target="_blank"  title="새창열림">협심증 및 심근경색센터</a></li>
+									<li><a href="/dept/main/index.do?DP_CODE=ARRC" target="_blank" title="새창열림">부정맥센터</a></li>
+									<li><a href="/home/hbv/center/severe/intro/html.do" target="_blank" title="새창열림">중증심부전센터</a></li>
+									<li><a href="/home/hbv/center/heartvalve/intro/html.do"  target="_blank" title="새창열림">판막질환센터</a></li>
+									<li><a href="http://www.samsunghospital.com/dept/main/index.do?DP_CODE=CHDC"  target="_blank" title="새창열림">선천성 및 소아심장병센터</a></li>
+									<li><a href="http://www.samsunghospital.com/dept/main/index.do?DP_CODE=pahclinic"  target="_blank" title="새창열림">폐고혈압센터</a></li>
+									<li><a href="/dept/main/index.do?DP_CODE=PSC" target="_blank" title="새창 열림">뇌졸중센터</a></li>
+									<li><a href="/home/hbv/center/blood/intro/html.do" target="_blank" title="새창열림">혈관센터</a></li>
+									<li><a href="/home/hbv/center/imaging/intro/html.do" target="_blank" title="새창열림">이미징센터</a></li>
+									<li><a href="/home/hbv/center/rehabilitation/intro/html.do" target="_blank" title="새창열림">예방재활센터</a></li>
+									
+								</ul>
+							</div>
+							<div class="inner_center_columnpart">
+								<h4><a href="/home/reservation/deptSearch2.do?DP_TYPE=C" target="_blank">특성화센터</a></h4>
+								<ul>
+									<li><a href="/dept/main/index.do?DP_CODE=NREHNS" target="_blank" title="새창열림">뇌신경센터</a></li>
+									<li><a href="/dept/main/index.do?DP_CODE=FETC" target="_blank" title="새창 열림">모아집중치료센터</a></li>
+									<li><a href="/dept/main/index.do?DP_CODE=PDC" target="_blank" title="새창열림">소아청소년센터</a></li>
+									
+									<li><a href="/dept/main/index.do?DP_CODE=OTC" target="_blank" title="새창열림">장기이식센터</a></li>
+									<li><a href="/dept/main/index.do?DP_CODE=ST" target="_blank" title="새창열림">척추종양센터</a></li>
+								</ul>
+							</div>
+						</div><!-- //wrap_center_column02 -->
+ 
+						 
+						<div class="wrap_center_column wrap_center_column03">
+							<div class="inner_center_columnpart">
+							<h4><a href="/home/reservation/deptSearch2.do?DP_TYPE=C" target="_blank">기능센터</a></h4>
+							<ul>
+								<li><a href="/dept/main/index.do?DP_CODE=NS2" target="_blank" title="새창열림">감마나이프센터</a></li>
+								 <li><a href="http://blog.naver.com/cipacsmc" target="_blank" title="새창 열림">감염병대응센터</a></li>
+								<li><a href="/dept/main/index.do?DP_CODE=SCC" target="_blank" title="새창열림">스포츠의학센터</a></li>
+								<li><a href="/dept/main/index.do?DP_CODE=AMYLOID" target="_blank" title="새창열림">아밀로이드증센터</a></li>
+								 
+								<li><a href="/dept/main/index.do?DP_CODE=DEP" target="_blank" title="새창열림">우울증센터</a></li>
+								<li><a href="/dept/main/index.do?DP_CODE=CBT61" target="_blank" title="새창열림">인공와우센터</a></li>
+							</ul>
+							</div>
+							<div class="inner_center_columnpart">		
+								<h4><a href="/home/reservation/deptSearch.do?DP_TYPE=O" target="_blank" title="새창열림">진료과 / 클리닉</a></h4>
+								<ul>
+									<li><a href="/home/reservation/deptSearch.do?DP_TYPE=O" target="_blank" title="새창열림">진료과 홈페이지 (찾기)</a></li>
+									<li><a href="/home/reservation/deptSearch3.do?DP_TYPE=N" target="_blank" title="새창열림">클리닉 홈페이지 (찾기)</a></li>
+								</ul>
+							</div>
+							
+						</div><!-- //wrap_center_column03 -->
+						<div class="wrap_center_column wrap_center_column04">
+							<div class="inner_center_columnpart">
+								<h4>진료지원</h4>
+								<ul>
+									<li><a href="/dept/main/index.do?DP_CODE=NSD" target="_blank" title="새창 열림">간호본부</a></li>
+									<!-- <li><a href="/dept/main/index.do?DP_CODE=HHC" target="_blank" title="새창 열림">가정간호실</a></li> -->
+									<li><a href="/dept/main/index.do?DP_CODE=SWK" target="_blank" title="새창열림">사회복지상담</a></li>
+									<li><a href="/dept/main/index.do?DP_CODE=PH" target="_blank" title="새창열림">약제부</a></li>
+									<li><a href="/dept/main/index.do?DP_CODE=DD2" target="_blank" title="새창열림">영양팀</a></li>
+									<!-- <li><a href="/dept/main/index.do?DP_CODE=N" target="_blank" title="새창열림">투석실</a></li> -->
+								</ul>
+							</div>
+							<div class="inner_center_columnpart">
+								<h4>교육센터</h4>
+								<ul>
+									<li><a href="/dept/main/index.do?DP_CODE=ED" target="_blank" title="새창열림">교육인재개발실(Anymed)</a></li>
+									<li><a href="/dept/main/index.do?DP_CODE=DM" target="_blank" title="새창 열림">당뇨교육실</a></li>
+									<li><a href="/dept/main/index.do?DP_CODE=HS" target="_blank" title="새창열림">병원학교</a></li>
+									<li><a href="/dept/main/index.do?DP_CODE=CIC" target="_blank" title="새창열림">암교육센터</a></li>
+									<li><a href="https://library.samsunghospital.com" target="_blank" title="새창열림">의학정보팀</a></li> 
+								</ul>
+							</div>
+						</div><!-- //wrap_center_column04 -->
+						<div class="wrap_center_column wrap_center_column05">
+							<div class="inner_center_columnpart">
+								<h4>연구센터</h4>
+								<ul>
+									<li><a href="/home/future/main/index.do" target="_blank" title="새창 열림">미래의학연구원</a></li> 
+									<li><a href="/dept/main/index.do?DP_CODE=CEC" target="_blank" title="새창 열림">임상의학연구소</a></li> 
+									<li><a href="http://www.e-irb.com/index.jsp?irbcd=45d2c06bd44bde5a0ea299c973f97684" target="_blank" title="새창 열림">e-IRB</a></li>
+								</ul>
+							</div>
+							<div class="inner_center_columnpart">
+								<h4>SMC 네트워크</h4>
+								<ul>
+									<li><a href="https://lab.samsunghospital.com:7443/main" target="_blank" title="새창열림">진단검사 온라인수탁</a></li>
+									<li><a href="http://www.refer.co.kr"  target="_blank" title="새창 열림">SMC파트너즈센터</a></li>
+								</ul>
+							</div>
+							
+						</div><!-- //wrap_center_column05 -->
+				</div>
+				<div class="family-link item05 family-link-new" style="margin-bottom:0;">
+					<h3>패밀리사이트</h3>
+					<!-- 2017-06-05 버튼 추가 --><a href="#" class="btn_cls_layerlink"><span style="position:absolute;top:-999px;font-size:1px;opacity:0;">레이어 닫기</span></a>
+						<ul>
+							<li><a href="http://www.smc.or.kr" target="_blank" title="새창 열림">삼성의료원</a></li>
+							<li><a href="http://www.kbsmc.co.kr" target="_blank" title="새창 열림">강북삼성병원</a></li>
+							<li><a href="http://smc.skku.edu" target="_blank" title="새창 열림">삼성창원병원</a></li>
+							<li><a href="https://srm.samsunghospital.com" target="_blank" title="새창 열림">삼성의료원 열린구매</a></li>
+							<li><a href="http://www.skkumed.ac.kr" target="_blank" title="새창 열림">성균관대학교 의과대학</a></li>
+ 							<!-- <li><a href="http://www.refer.co.kr"  target="_blank" title="새창 열림">SMC파트너즈센터</a></li> -->
+						</ul>
+				</div>
+				<!-- <div class="language-link">
+					<h2>Languages</h2>
+					<ul>
+						<li><a href="http://www.samsunghospital.com/gb/language/english/main/index.do" target="_blank" title="새창열림">ENGLISH</a></li>
+						<li><a href="http://japanese.samsunghospital.com" target="_blank" title="새창열림">JAPANESE</a></li>
+						<li><a href="http://chinese.samsunghospital.com" target="_blank" title="새창열림">CHINESE</a></li>
+						<li><a href="http://arabic.samsunghospital.com" target="_blank" title="새창열림">ARABIC</a></li>
+						<li><a href="http://russian.samsunghospital.com" target="_blank" title="새창열림">RUSSIAN</a></li>
+						<li><a href="http://french.samsunghospital.com" target="_blank" title="새창열림">FRENCH</a></li>
+						<li><a href="http://german.samsunghospital.com" target="_blank" title="새창열림">GERMAN</a></li>
+						<li><a href="http://hindi.samsunghospital.com" target="_blank" title="새창열림">HINDI</a></li>
+						<li><a href="http://mongolic.samsunghospital.com" target="_blank" title="새창열림">MONGOLIAN</a></li>
+						<li><a href="http://portuguese.samsunghospital.com" target="_blank" title="새창열림">PORTUGUESE</a></li>
+						<li><a href="http://spainish.samsunghospital.com" target="_blank" title="새창열림">SPANISH</a></li>
+						<li><a href="http://thai.samsunghospital.com" target="_blank" title="새창열림">THAI</a></li>
+						<li><a href="http://vietnamese.samsunghospital.com" target="_blank" title="새창열림">VIETNAMESE</a></li>
+					</ul>
+				</div> -->
+			</div>
+		</div>
+		
+		
+		
+		
+		
+		<div id="footerWrap">
+			<div class="footer-link">
+				<a href="/home/member/agreement.do" target="_blank" title="새창열림">회원약관</a>
+				<a href="/home/member/protect.do" target="_blank" title="새창열림" class="privacy"><strong>개인정보처리방침</strong></a>
+				<a href="/home/popup/pop_right.do" class="privacy_next" onclick="window.open(this.href,'onechk','width=650, height=700, scrollbars=yes');return false;" title="팝업 열림">환자의 권리와 의무</a>
+				<a href="/home/info/unInsuraList.do" target="_blank" title="새창열림">비급여 진료비 안내</a>
+				<a href="/home/share/customerWrite.do">고객의 소리</a>
+				<a href="/dept/common/siteMap.do?DP_CODE=DD2">사이트맵</a>
+				
+			</div>
+			<div class="footer-sns">
+				<div class="outer_secure_marknew">
+					<a href="/home/popup/isms.do" class="isms_pop_new" onclick="window.open(this.href,'onechk01','width=621, height=880, top=0, left=100, scrollbars=yes');return false;" title="새창열림" ><span class="visuallyhidden">정보보호관리체계인증 상세팝업</span></a>
+				</div>
+				<div class="inner_our_sns">
+					<a href="https://twitter.com/mySMC" target="_blank" class="ico-twitter"><span class="visually-hidden">트위터</span></a>
+					<a href="http://www.facebook.com/SamsungMedicalCenter" target="_blank" class="ico-facebook"><span class="visually-hidden">페이스북</span></a>
+					
+					<a href="http://www.youtube.com/SamsungMedicalCenter" target="_blank" class="ico-youtube"><span class="visually-hidden">유튜브</span></a>				
+				</div>
+				<style type="text/css">
+					#footerWrap .footer-sns .outer_secure_marknew .isms_pop_new {display:block; margin-bottom:15px; width:222px; height:37px;  background:url(/_newhome/ui/_component/static/img/ico/pc_isms_authnew.png) no-repeat 0 0;}
+					#footerWrap .footer-sns .inner_our_sns {text-align:right;}
+					#footerWrap .footer-sns .inner_our_sns  a {margin-left:17px; }
+					#footerWrap .footer-sns .inner_our_sns  a:first-child {margin-left:0;} 
+				</style>
+			</div>
+			<div class="address-copy">
+				
+				<address>서울특별시 강남구 일원로 81 삼성서울병원 / 대표전화 : 1599-3114 / 사업자등록번호 : 213-82-05096 박승우</address>
+				<p class="copy">COPYRIGHT&copy;1996-2015 BY SAMSUNG MEDICAL CENTER. ALL RIGHTS RESERVED.</p>
+				<span class="hidden-text">203.249.223.50</span>
+			</div>
+			 
+		</div>
+
+		<script type="text/javascript" src="/_newhome/ui/home/static/js/uijs_pbonly.js"></script><!-- 2017-06-05 신규파일 추가 -->
+	
+	
+	
+	</div>
+	<!-- footer 끝 -->
+</div>
+
+			
+			
+			
+			
+			
+	
+	
+	
+	
+	
+
+
+<!-- 2013년 리뉴얼 삭제 
+</div>
+ -->
+<!--// end of #wrapper * -->
+
+
+
+
+
+
+<!-- *** IE PNG Fix Plugin *** -->
+<!--[if lte IE 6]>
+<script type="text/javascript" src="/dept/js/jquery.pngFix.pack.js"></script><noscript></noscript>
+<script type="text/javascript" src="/dept/js/pluginpage.js"></script><noscript></noscript>
+<![endif]-->
+<!--// *** IE PNG Fix Plugin *** -->
+<script type="text/javascript">
+//<![CDATA[
+	siteOnloadEvent();
+//]]>
+</script><noscript></noscript>
+ 
+ 
+
+<script type="text/javascript" src="/dept/js/main.js"></script>
+<script type="text/javascript" src="/dept/js/ui-smc.js"></script>
+<script type="text/javascript">
+	tableBrd();
+</script>
+
+<!-- Facebook Pixel Code 20170824 START-->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window,document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '189293891611819'); 
+fbq('track', 'PageView');
+</script>
+<noscript>
+<img height="1" width="1" src="https://www.facebook.com/tr?id=189293891611819&ev=PageView&noscript=1"/>
+</noscript>
+<!-- End Facebook Pixel Code  20170824 END -->
+</div>
+</body>
+</html>
+
